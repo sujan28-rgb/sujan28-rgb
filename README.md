@@ -17,6 +17,21 @@ I also built **LifeQuest**, where completing a task earns XP and gold. Its rewar
 | Interfaces | React, HTML, CSS, Tailwind CSS |
 | Backend and data | Node.js, FastAPI, SQLite, PostgreSQL, MongoDB |
 
+### Certificates
+
+| Course | Issued by | Completed |
+| --- | --- | --- |
+| [Play It Safe: Manage Security Risks](https://coursera.org/verify/ZZ3J3LNTMRTL) | Google via Coursera | Sep 2026 |
+| [Foundations of Cybersecurity](https://coursera.org/verify/HZPVUGS9NK5Z) | Google via Coursera | Aug 2026 |
+| GitHub Basics | Simplilearn SkillUp | Sep 2026 |
+| MATLAB Onramp | MathWorks Training Services | Jul 2026 |
+| Introduction to HTML | Simplilearn SkillUp | Jul 2025 |
+
+### Hackathons
+
+- **Hacktoberfest Hack Day Coimbatore** — attended the INIT Club and iDEA Club event on 8 October 2026.
+- **Adobe University Hackathon** — received a certificate of participation from Adobe on 9 August 2026.
+
 ## Projects and repositories
 
 <table>
