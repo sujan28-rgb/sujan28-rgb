@@ -1,9 +1,11 @@
-![Sujan Dharma](repo-cover.svg)
+![SUJAN D A](repo-cover.svg)
 
 ## `whoami`
 
 ```python
-class SujanDharma:
+class SujanDA:
+    name = "SUJAN D A"
+
     building = [
         "LifeQuest — daily habits with RPG rewards",
         "Sentinel Evidence — a team project for investigating Windows events",
