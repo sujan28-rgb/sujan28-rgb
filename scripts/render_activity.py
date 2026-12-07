@@ -58,7 +58,7 @@ for index, count in enumerate(totals):
 parts.append('<path d="M32 291h896" stroke="#747997"/><text x="32" y="333" fill="#c1c3d9" font-size="16">One bar per week, earliest to latest. Coral marks peak activity.</text></g></svg>')
 svg = "\n".join(parts) + "\n"
 ET.fromstring(svg)
-Path("assets/activity/weekly.svg").write_text(svg, encoding="utf-8")
+Path("assets/activity/weekly-indigo.svg").write_text(svg, encoding="utf-8")
 
 def panel(title, body, subtitle):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 466 192" role="img" aria-label="{title}">
@@ -72,7 +72,7 @@ def panel(title, body, subtitle):
 
 def write_card(name, content):
     ET.fromstring(content)
-    Path(f"assets/activity/{name}.svg").write_text(content + "\n", encoding="utf8")
+    Path(f"assets/activity/{name}-indigo.svg").write_text(content + "\n", encoding="utf8")
 
 
 # The current calendar day remains open until it ends.
