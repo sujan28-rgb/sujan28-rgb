@@ -1,15 +1,25 @@
-![Sujan, web developer in Coimbatore. A golden trail climbs toward a summit flag.](./banner.svg)
+![Sujan](repo-cover.svg)
 
-I like giving everyday tasks a little game logic. In **LifeQuest**, checking off a habit earns your character experience and gold.
+I build web apps in Coimbatore. In **LifeQuest**, a habit earns XP. In **Sentinel Evidence**, a team project, my focus was getting Windows telemetry into a form the team could investigate.
 
-## LifeQuest
+## Selected work
 
-A habit tracker with a quest board, a boss arena, and an item shop. The part I like best is how one small decision connects the whole app: the difficulty of a task helps determine its reward, and that reward moves your character toward the next level.
+[![LifeQuest](https://raw.githubusercontent.com/sujan28-rgb/Web-development/main/repo-cover.svg)](https://github.com/sujan28-rgb/Web-development)
 
-[Explore LifeQuest ↗](https://github.com/sujan28-rgb/Web-development) · [Open the quest board](https://github.com/sujan28-rgb/Web-development/blob/main/src/components/QuestBoard.tsx) · [See how rewards work](https://github.com/sujan28-rgb/Web-development/blob/main/server/rpgEngine.ts)
+Turn daily tasks into quests, earn gold, and take on a boss. [Explore the game →](https://github.com/sujan28-rgb/Web-development)
 
-**Built with** React · TypeScript · SQLite
+[![Sentinel Evidence](https://raw.githubusercontent.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club/main/repo-cover.svg)](https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club)
 
-## Personal portfolio
+Trace a claim about Windows activity back to the events behind it. [Explore the team build →](https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club)
 
-My home on the web, built with HTML, CSS, and JavaScript. Browse the layout, styles, and interactions in [the portfolio repository ↗](https://github.com/sujan28-rgb/portfolio).
+[![Portfolio](https://raw.githubusercontent.com/sujan28-rgb/portfolio/master/repo-cover.svg)](https://github.com/sujan28-rgb/portfolio)
+
+Explore my personal site and its light and dark themes. [Browse the portfolio →](https://github.com/sujan28-rgb/portfolio)
+
+## More repositories
+
+- [Sentinel Evidence design brief](https://github.com/sujan28-rgb/Root-access) — the investigation system on paper.
+- [Artisan Workspace](https://github.com/sujan28-rgb/ArtisanWorkspace) — a shared workspace for voice-based product listings.
+- [README Template](https://github.com/sujan28-rgb/README-Template) — a reusable project documentation starter.
+- [LeetCode](https://github.com/sujan28-rgb/LeetCode-Solution) — a starting point for algorithm practice.
+- [First commit](https://github.com/sujan28-rgb/New-init-repo) — my first HTML paragraph.
