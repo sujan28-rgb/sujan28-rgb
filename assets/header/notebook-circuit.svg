@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" role="img" aria-labelledby="t"><title id="t">SUJAN D A — Project notebook</title>
+<rect width="1000" height="290" fill="#f6f0df"/><path d="M35 41h930M35 252h930" stroke="#183c36" stroke-width="2"/>
+<g fill="#183c36"><text x="39" y="77" font-family="monospace" font-size="19" letter-spacing="3">PROJECT NOTEBOOK</text><text x="30" y="184" font-family="Georgia,serif" font-weight="bold" font-size="106" letter-spacing="-4">SUJAN D A</text><text x="39" y="225" font-family="Georgia,serif" font-size="25" font-style="italic">Game mechanics, interfaces and evidence.</text></g>
+<defs><pattern id="ink" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0v8" stroke="#183c36" stroke-width="3"/></pattern></defs>
+<style>
+@keyframes register{0%,100%{transform:translateX(0)}50%{transform:translateX(-7px)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes signal{to{stroke-dashoffset:-168}}
+@media(prefers-reduced-motion:no-preference){
+.plate{animation:register 7s ease-in-out infinite}
+.rotor{transform-origin:822px 145px;animation:orbit 12s linear infinite}
+.packet{animation:signal 3.4s linear infinite}
+}
+</style>
+<circle cx="823" cy="145" r="86" fill="#c45532"/><g class="plate"><circle cx="793" cy="148" r="82" fill="url(#ink)"/></g><circle cx="822" cy="145" r="33" fill="#f6f0df"/><g fill="none" stroke="#183c36">
+<circle cx="822" cy="145" r="24" stroke-width="1" opacity=".45"/>
+<g class="rotor"><path d="M822 121a24 24 0 0 1 23 17" stroke-width="3"/><circle cx="822" cy="121" r="3" fill="#183c36"/></g>
+<g stroke-width="1.4"><path d="M638 148h34l13-13h33m-66 24h33l9-9h21" opacity=".38"/><path class="packet" d="M638 148h34l13-13h33" stroke="#a14125" stroke-width="2.5" stroke-dasharray="8 76"/></g>
+<circle cx="638" cy="148" r="2.5"/><circle cx="652" cy="159" r="2.5"/>
+</g></svg>
