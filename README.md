@@ -119,3 +119,8 @@ class SujanDA:
 ## GitHub activity
 
 [![Purple contribution skyline and GitHub stats for SUJAN D A](./assets/activity/skyline.svg)](https://github.com/sujan28-rgb?tab=overview)
+
+<p align="center">
+  <img src="./assets/activity/streak.svg" width="49%" alt="Current contribution streak and best streak in the skyline period"/>
+  <img src="./assets/activity/languages.svg" width="49%" alt="Top languages by code bytes in public, non-fork repositories"/>
+</p>

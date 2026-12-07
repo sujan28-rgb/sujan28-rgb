@@ -1,6 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 364" role="img" aria-labelledby="title desc">
 <title id="title">GitHub activity · SUJAN D A</title>
 <desc id="desc">07 Dec 2025 – 07 Dec 2026. 53 contributions across 16 active days. Tall violet blocks mark busier days.</desc>
+<style>
+@keyframes rise { from { transform:scaleY(.08) } to { transform:scaleY(1) } }
+@media (prefers-reduced-motion:no-preference) { .tower { animation:rise 0.85s ease-out backwards } }
+</style>
 <defs><linearGradient id="bg"><stop stop-color="#101420"/><stop offset="1" stop-color="#241b40"/></linearGradient></defs>
 <rect x="1" y="1" width="958" height="362" rx="14" fill="url(#bg)" stroke="#40345e"/>
 <g font-family="Segoe UI,Arial,sans-serif"><text x="32" y="39" fill="#c6baff" font-size="16" letter-spacing="2">CONTRIBUTION SKYLINE</text>
@@ -554,7 +558,7 @@
 <path d="M654 269l7 -3 7 3 -7 3z" fill="#312b45"/></g>
 <g><title>2026-09-04: 0 contributions</title>
 <path d="M647 277l7 -3 7 3 -7 3z" fill="#312b45"/></g>
-<g><title>2026-09-05: 2 contributions</title>
+<g class="tower" style="transform-origin:646px 285px;animation-delay:532ms"><title>2026-09-05: 2 contributions</title>
 <path d="M640 259l7 3v26l-7 -3z" fill="#6d559a"/><path d="M647 262l7 -3v26l-7 3z" fill="#503b7b"/>
 <path d="M640 259l7 -3 7 3 -7 3z" fill="#9575d6"/></g>
 <g><title>2026-09-06: 0 contributions</title>
@@ -569,10 +573,10 @@
 <path d="M670 269l7 -3 7 3 -7 3z" fill="#312b45"/></g>
 <g><title>2026-09-11: 0 contributions</title>
 <path d="M663 277l7 -3 7 3 -7 3z" fill="#312b45"/></g>
-<g><title>2026-09-12: 5 contributions</title>
+<g class="tower" style="transform-origin:662px 285px;animation-delay:546ms"><title>2026-09-12: 5 contributions</title>
 <path d="M656 215l7 3v70l-7 -3z" fill="#6d559a"/><path d="M663 218l7 -3v70l-7 3z" fill="#503b7b"/>
 <path d="M656 215l7 -3 7 3 -7 3z" fill="#d5bdff"/></g>
-<g><title>2026-09-13: 1 contributions</title>
+<g class="tower" style="transform-origin:720px 237px;animation-delay:560ms"><title>2026-09-13: 1 contributions</title>
 <path d="M714 225l7 3v12l-7 -3z" fill="#6d559a"/><path d="M721 228l7 -3v12l-7 3z" fill="#503b7b"/>
 <path d="M714 225l7 -3 7 3 -7 3z" fill="#7358ad"/></g>
 <g><title>2026-09-14: 0 contributions</title>
@@ -587,7 +591,7 @@
 <path d="M679 277l7 -3 7 3 -7 3z" fill="#312b45"/></g>
 <g><title>2026-09-19: 0 contributions</title>
 <path d="M672 285l7 -3 7 3 -7 3z" fill="#312b45"/></g>
-<g><title>2026-09-20: 6 contributions</title>
+<g class="tower" style="transform-origin:736px 237px;animation-delay:574ms"><title>2026-09-20: 6 contributions</title>
 <path d="M730 167l7 3v70l-7 -3z" fill="#6d559a"/><path d="M737 170l7 -3v70l-7 3z" fill="#503b7b"/>
 <path d="M730 167l7 -3 7 3 -7 3z" fill="#d5bdff"/></g>
 <g><title>2026-09-21: 0 contributions</title>
@@ -602,7 +606,7 @@
 <path d="M695 277l7 -3 7 3 -7 3z" fill="#312b45"/></g>
 <g><title>2026-09-26: 0 contributions</title>
 <path d="M688 285l7 -3 7 3 -7 3z" fill="#312b45"/></g>
-<g><title>2026-09-27: 2 contributions</title>
+<g class="tower" style="transform-origin:752px 237px;animation-delay:588ms"><title>2026-09-27: 2 contributions</title>
 <path d="M746 211l7 3v26l-7 -3z" fill="#6d559a"/><path d="M753 214l7 -3v26l-7 3z" fill="#503b7b"/>
 <path d="M746 211l7 -3 7 3 -7 3z" fill="#9575d6"/></g>
 <g><title>2026-09-28: 0 contributions</title>
@@ -623,31 +627,31 @@
 <path d="M755 245l7 -3 7 3 -7 3z" fill="#312b45"/></g>
 <g><title>2026-10-06: 0 contributions</title>
 <path d="M748 253l7 -3 7 3 -7 3z" fill="#312b45"/></g>
-<g><title>2026-10-07: 1 contributions</title>
+<g class="tower" style="transform-origin:747px 261px;animation-delay:602ms"><title>2026-10-07: 1 contributions</title>
 <path d="M741 249l7 3v12l-7 -3z" fill="#6d559a"/><path d="M748 252l7 -3v12l-7 3z" fill="#503b7b"/>
 <path d="M741 249l7 -3 7 3 -7 3z" fill="#7358ad"/></g>
-<g><title>2026-10-08: 3 contributions</title>
+<g class="tower" style="transform-origin:740px 269px;animation-delay:602ms"><title>2026-10-08: 3 contributions</title>
 <path d="M734 224l7 3v45l-7 -3z" fill="#6d559a"/><path d="M741 227l7 -3v45l-7 3z" fill="#503b7b"/>
 <path d="M734 224l7 -3 7 3 -7 3z" fill="#b092f0"/></g>
 <g><title>2026-10-09: 0 contributions</title>
 <path d="M727 277l7 -3 7 3 -7 3z" fill="#312b45"/></g>
-<g><title>2026-10-10: 2 contributions</title>
+<g class="tower" style="transform-origin:726px 285px;animation-delay:602ms"><title>2026-10-10: 2 contributions</title>
 <path d="M720 259l7 3v26l-7 -3z" fill="#6d559a"/><path d="M727 262l7 -3v26l-7 3z" fill="#503b7b"/>
 <path d="M720 259l7 -3 7 3 -7 3z" fill="#9575d6"/></g>
 <g><title>2026-10-11: 0 contributions</title>
 <path d="M778 237l7 -3 7 3 -7 3z" fill="#312b45"/></g>
-<g><title>2026-10-12: 2 contributions</title>
+<g class="tower" style="transform-origin:777px 245px;animation-delay:616ms"><title>2026-10-12: 2 contributions</title>
 <path d="M771 219l7 3v26l-7 -3z" fill="#6d559a"/><path d="M778 222l7 -3v26l-7 3z" fill="#503b7b"/>
 <path d="M771 219l7 -3 7 3 -7 3z" fill="#9575d6"/></g>
 <g><title>2026-10-13: 0 contributions</title>
 <path d="M764 253l7 -3 7 3 -7 3z" fill="#312b45"/></g>
-<g><title>2026-10-14: 1 contributions</title>
+<g class="tower" style="transform-origin:763px 261px;animation-delay:616ms"><title>2026-10-14: 1 contributions</title>
 <path d="M757 249l7 3v12l-7 -3z" fill="#6d559a"/><path d="M764 252l7 -3v12l-7 3z" fill="#503b7b"/>
 <path d="M757 249l7 -3 7 3 -7 3z" fill="#7358ad"/></g>
-<g><title>2026-10-15: 1 contributions</title>
+<g class="tower" style="transform-origin:756px 269px;animation-delay:616ms"><title>2026-10-15: 1 contributions</title>
 <path d="M750 257l7 3v12l-7 -3z" fill="#6d559a"/><path d="M757 260l7 -3v12l-7 3z" fill="#503b7b"/>
 <path d="M750 257l7 -3 7 3 -7 3z" fill="#7358ad"/></g>
-<g><title>2026-10-16: 4 contributions</title>
+<g class="tower" style="transform-origin:749px 277px;animation-delay:616ms"><title>2026-10-16: 4 contributions</title>
 <path d="M743 207l7 3v70l-7 -3z" fill="#6d559a"/><path d="M750 210l7 -3v70l-7 3z" fill="#503b7b"/>
 <path d="M743 207l7 -3 7 3 -7 3z" fill="#d5bdff"/></g>
 <g><title>2026-10-17: 0 contributions</title>
@@ -658,14 +662,14 @@
 <path d="M787 245l7 -3 7 3 -7 3z" fill="#312b45"/></g>
 <g><title>2026-10-20: 0 contributions</title>
 <path d="M780 253l7 -3 7 3 -7 3z" fill="#312b45"/></g>
-<g><title>2026-10-21: 2 contributions</title>
+<g class="tower" style="transform-origin:779px 261px;animation-delay:630ms"><title>2026-10-21: 2 contributions</title>
 <path d="M773 235l7 3v26l-7 -3z" fill="#6d559a"/><path d="M780 238l7 -3v26l-7 3z" fill="#503b7b"/>
 <path d="M773 235l7 -3 7 3 -7 3z" fill="#9575d6"/></g>
 <g><title>2026-10-22: 0 contributions</title>
 <path d="M766 269l7 -3 7 3 -7 3z" fill="#312b45"/></g>
 <g><title>2026-10-23: 0 contributions</title>
 <path d="M759 277l7 -3 7 3 -7 3z" fill="#312b45"/></g>
-<g><title>2026-10-24: 2 contributions</title>
+<g class="tower" style="transform-origin:758px 285px;animation-delay:630ms"><title>2026-10-24: 2 contributions</title>
 <path d="M752 259l7 3v26l-7 -3z" fill="#6d559a"/><path d="M759 262l7 -3v26l-7 3z" fill="#503b7b"/>
 <path d="M752 259l7 -3 7 3 -7 3z" fill="#9575d6"/></g>
 <g><title>2026-10-25: 0 contributions</title>
@@ -740,7 +744,7 @@
 <path d="M832 285l7 -3 7 3 -7 3z" fill="#312b45"/></g>
 <g><title>2026-11-29: 0 contributions</title>
 <path d="M890 237l7 -3 7 3 -7 3z" fill="#312b45"/></g>
-<g><title>2026-11-30: 1 contributions</title>
+<g class="tower" style="transform-origin:889px 245px;animation-delay:714ms"><title>2026-11-30: 1 contributions</title>
 <path d="M883 233l7 3v12l-7 -3z" fill="#6d559a"/><path d="M890 236l7 -3v12l-7 3z" fill="#503b7b"/>
 <path d="M883 233l7 -3 7 3 -7 3z" fill="#7358ad"/></g>
 <g><title>2026-12-01: 0 contributions</title>
@@ -755,7 +759,7 @@
 <path d="M848 285l7 -3 7 3 -7 3z" fill="#312b45"/></g>
 <g><title>2026-12-06: 0 contributions</title>
 <path d="M906 237l7 -3 7 3 -7 3z" fill="#312b45"/></g>
-<g><title>2026-12-07: 18 contributions</title>
+<g class="tower" style="transform-origin:905px 245px;animation-delay:728ms"><title>2026-12-07: 18 contributions</title>
 <path d="M899 175l7 3v70l-7 -3z" fill="#6d559a"/><path d="M906 178l7 -3v70l-7 3z" fill="#503b7b"/>
 <path d="M899 175l7 -3 7 3 -7 3z" fill="#d5bdff"/></g>
 <text x="32" y="333" fill="#c5bdd6" font-size="16">Each tile is one day. Taller towers mark more activity.</text></g></svg>
