@@ -1,8 +1,19 @@
 ![Sujan Dharma](repo-cover.svg)
 
-## `$ whoami`
+## `whoami`
 
-I'm **Sujan Dharma**. I built **LifeQuest** around a simple idea: finishing a daily task should feel like leveling up in a game. On **Sentinel Evidence**, I worked on importing Windows events, normalizing the records, and storing them in SQLite so the team could trace findings back to their source.
+```python
+class SujanDharma:
+    building = [
+        "LifeQuest — daily habits with RPG rewards",
+        "Sentinel Evidence — a team project for investigating Windows events",
+    ]
+
+    exploring = ["Game progression", "Event normalization", "Interface design"]
+    stack = ["React", "TypeScript", "Python", "SQLite"]
+
+    sentinel_contribution = "Import Windows events, normalize them, and store them in SQLite."
+```
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/sujan-dharma-a8730336b/)
 
