@@ -2,11 +2,20 @@
 
 [Email me](mailto:dharmasujan19@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sujan-dharma-a8730336b/) · [GitHub repositories](https://github.com/sujan28-rgb?tab=repositories) &nbsp; ![Profile views](https://komarev.com/ghpvc/?username=sujan28-rgb&label=PROFILE%20VIEWS&color=585e99&style=flat-square)
 
-## About me
+## `whoami`
 
-I like the part of a project where a small decision changes what someone sees on screen. In LifeQuest, that decision is how much XP a task earns. In Sentinel Evidence, it’s how to keep a finding connected to the Windows event it came from.
+I'm **SUJAN D A**, a cybersecurity analyst interested in AI and large language models. On the **Sentinel Evidence** team, I worked on turning raw Windows events into consistent SQLite records so an investigator can trace a finding back to its source. [Explore Sentinel Evidence](https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club)
 
-<img src="./assets/stack/react-indigo.svg" height="26" alt="React"/> <img src="./assets/stack/typescript-indigo.svg" height="26" alt="TypeScript"/> <img src="./assets/stack/python-indigo.svg" height="26" alt="Python"/> <img src="./assets/stack/sqlite-indigo.svg" height="26" alt="SQLite"/>
+I also built **LifeQuest**, where completing a task earns XP and gold. Its reward engine connects the difficulty of a task to what happens on the quest board. [Read the reward logic](https://github.com/sujan28-rgb/Web-development/blob/main/server/rpgEngine.ts)
+
+### Skills
+
+| Area | Tools and techniques |
+| --- | --- |
+| Security analysis | Windows telemetry, event normalization, evidence tracing |
+| Languages | Python, TypeScript, JavaScript, SQL |
+| Interfaces | React, HTML, CSS, Tailwind CSS |
+| Backend and data | Node.js, FastAPI, SQLite, PostgreSQL, MongoDB |
 
 ## Projects and repositories
 
