@@ -1,4 +1,12 @@
-![SUJAN D A](repo-cover.svg)
+<img src="./repo-cover.svg" width="100%" alt="SUJAN D A · React, TypeScript, Python, SQLite · Quest systems in LifeQuest and event intake for Sentinel Evidence"/>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sujan-dharma-a8730336b/"><img src="./assets/header/linkedin.svg" alt="Connect on LinkedIn"/></a>
+  &nbsp;
+  <a href="https://github.com/sujan28-rgb?tab=repositories"><img src="./assets/header/github.svg" alt="Browse my GitHub repositories"/></a>
+</p>
+
+---
 
 ## `whoami`
 
@@ -16,8 +24,6 @@ class SujanDA:
 
     sentinel_contribution = "Import Windows events, normalize them, and store them in SQLite."
 ```
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/sujan-dharma-a8730336b/)
 
 ## Projects and repositories
 
