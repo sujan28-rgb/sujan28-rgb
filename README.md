@@ -1,6 +1,10 @@
-![Sujan](repo-cover.svg)
+![Sujan Dharma](repo-cover.svg)
 
-I build web apps in Coimbatore. In **LifeQuest**, a habit earns XP. In **Sentinel Evidence**, a team project, my focus was getting Windows telemetry into a form the team could investigate.
+## `$ whoami`
+
+I'm **Sujan Dharma**. I built **LifeQuest** around a simple idea: finishing a daily task should feel like leveling up in a game. On **Sentinel Evidence**, I worked on importing Windows events, normalizing the records, and storing them in SQLite so the team could trace findings back to their source.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/sujan-dharma-a8730336b/)
 
 ## Projects and repositories
 
