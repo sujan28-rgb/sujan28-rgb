@@ -1,4 +1,4 @@
-![SUJAN D A · Cybersecurity Analyst · AI & LLMs](./assets/header/sujan-signature-indigo.svg)
+![SUJAN D A · Cybersecurity Analyst · AI & LLMs](./assets/header/sujan-signature-indigo-bright.svg)
 
 [Email me](mailto:dharmasujan19@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sujan-dharma-a8730336b/) · [GitHub repositories](https://github.com/sujan28-rgb?tab=repositories) &nbsp; ![Profile views](https://komarev.com/ghpvc/?username=sujan28-rgb&label=PROFILE%20VIEWS&color=585e99&style=flat-square)
 
@@ -13,7 +13,7 @@ I like the part of a project where a small decision changes what someone sees on
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/sujan28-rgb/Web-development"><img src="./assets/cards/lifequest-indigo.svg" width="100%" alt="LifeQuest"/></a>
+<a href="https://github.com/sujan28-rgb/Web-development"><img src="./assets/cards/lifequest-indigo-bright.svg" width="100%" alt="LifeQuest"/></a>
 <h3>LifeQuest</h3>
 <p><em>A habit tracker with an RPG reward system</em></p>
 <p>Finish a task to earn XP and gold. Task difficulty and streaks feed into the reward calculation, so checking off a habit can push your character into the next level.</p>
@@ -21,7 +21,7 @@ I like the part of a project where a small decision changes what someone sees on
 <p><a href="https://github.com/sujan28-rgb/Web-development"><strong>➜ Explore repository</strong></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club"><img src="./assets/cards/sentinel-indigo.svg" width="100%" alt="Sentinel Evidence"/></a>
+<a href="https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club"><img src="./assets/cards/sentinel-indigo-bright.svg" width="100%" alt="Sentinel Evidence"/></a>
 <h3>Sentinel Evidence</h3>
 <p><em>An investigation workspace for Windows events</em></p>
 <p>Follow a finding back to the event records that support it. On this team project, my focus was intake, normalization, and SQLite storage.</p>
@@ -31,7 +31,7 @@ I like the part of a project where a small decision changes what someone sees on
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/sujan28-rgb/portfolio"><img src="./assets/cards/portfolio-indigo.svg" width="100%" alt="Personal Portfolio"/></a>
+<a href="https://github.com/sujan28-rgb/portfolio"><img src="./assets/cards/portfolio-indigo-bright.svg" width="100%" alt="Personal Portfolio"/></a>
 <h3>Personal Portfolio</h3>
 <p><em>A personal site with light and dark themes</em></p>
 <p>The home, about, and project sections share one page. Open the source to see how the theme switch and navigation work with plain HTML, CSS, and JavaScript.</p>
@@ -39,7 +39,7 @@ I like the part of a project where a small decision changes what someone sees on
 <p><a href="https://github.com/sujan28-rgb/portfolio"><strong>➜ Explore repository</strong></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/sujan28-rgb/ArtisanWorkspace"><img src="./assets/cards/artisan-indigo.svg" width="100%" alt="Artisan Workspace"/></a>
+<a href="https://github.com/sujan28-rgb/ArtisanWorkspace"><img src="./assets/cards/artisan-indigo-bright.svg" width="100%" alt="Artisan Workspace"/></a>
 <h3>Artisan Workspace</h3>
 <p><em>A voice-to-listing prototype for artisans</em></p>
 <p>This fork contains a Python tool that turns a spoken product description into a structured marketplace listing. Its mock mode lets visitors try the workflow with sample data.</p>
@@ -49,7 +49,7 @@ I like the part of a project where a small decision changes what someone sees on
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/sujan28-rgb/Root-access"><img src="./assets/cards/brief-indigo.svg" width="100%" alt="Evidence Blueprint"/></a>
+<a href="https://github.com/sujan28-rgb/Root-access"><img src="./assets/cards/brief-indigo-bright.svg" width="100%" alt="Evidence Blueprint"/></a>
 <h3>Evidence Blueprint</h3>
 <p><em>A design brief for Sentinel Evidence</em></p>
 <p>The brief maps the journey from a Windows event to a claim a reviewer can check. Read it alongside the team implementation to see how the evidence model fits together.</p>
@@ -57,7 +57,7 @@ I like the part of a project where a small decision changes what someone sees on
 <p><a href="https://github.com/sujan28-rgb/Root-access"><strong>➜ Explore repository</strong></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/sujan28-rgb/README-Template"><img src="./assets/cards/template-indigo.svg" width="100%" alt="README Template"/></a>
+<a href="https://github.com/sujan28-rgb/README-Template"><img src="./assets/cards/template-indigo-bright.svg" width="100%" alt="README Template"/></a>
 <h3>README Template</h3>
 <p><em>A reusable starting point for project documentation</em></p>
 <p>This fork of Best-README-Template pairs a blank starter with a worked example. Pick the sections your project needs, then use the included issue templates for feedback.</p>
@@ -67,7 +67,7 @@ I like the part of a project where a small decision changes what someone sees on
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/sujan28-rgb/LeetCode-Solution"><img src="./assets/cards/leetcode-indigo.svg" width="100%" alt="LeetCode Practice"/></a>
+<a href="https://github.com/sujan28-rgb/LeetCode-Solution"><img src="./assets/cards/leetcode-indigo-bright.svg" width="100%" alt="LeetCode Practice"/></a>
 <h3>LeetCode Practice</h3>
 <p><em>A workspace for algorithm practice</em></p>
 <p>This collection is at its starting point. The README marks the spot for my first published solution.</p>
@@ -75,7 +75,7 @@ I like the part of a project where a small decision changes what someone sees on
 <p><a href="https://github.com/sujan28-rgb/LeetCode-Solution"><strong>➜ Explore repository</strong></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/sujan28-rgb/New-init-repo"><img src="./assets/cards/first-indigo.svg" width="100%" alt="First Commit"/></a>
+<a href="https://github.com/sujan28-rgb/New-init-repo"><img src="./assets/cards/first-indigo-bright.svg" width="100%" alt="First Commit"/></a>
 <h3>First Commit</h3>
 <p><em>My first HTML paragraph</em></p>
 <p>Open index1.html to see the single paragraph that started this repository. It’s a small snapshot of where my web projects began.</p>
@@ -85,7 +85,7 @@ I like the part of a project where a small decision changes what someone sees on
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/sujan28-rgb/sujan28-rgb"><img src="./assets/cards/profile-indigo.svg" width="100%" alt="Profile Gallery"/></a>
+<a href="https://github.com/sujan28-rgb/sujan28-rgb"><img src="./assets/cards/profile-indigo-bright.svg" width="100%" alt="Profile Gallery"/></a>
 <h3>Profile Gallery</h3>
 <p><em>The source for this GitHub profile</em></p>
 <p>Explore the Markdown layout and the SVG artwork behind these cards. Each illustration carries its own animation and a reduced-motion setting.</p>
@@ -97,5 +97,5 @@ I like the part of a project where a small decision changes what someone sees on
 
 ## GitHub activity
 
-<img src="./assets/activity/weekly-indigo.svg" width="100%" alt="Weekly contributions with repository and activity totals"/>
-<img src="./assets/activity/streak-indigo.svg" width="49%" alt="Current and best contribution streak"/> <img src="./assets/activity/languages-indigo.svg" width="49%" alt="Top languages in my public non-fork repositories"/>
+<img src="./assets/activity/weekly-indigo-bright.svg" width="100%" alt="Weekly contributions with repository and activity totals"/>
+<img src="./assets/activity/streak-indigo-bright.svg" width="49%" alt="Current and best contribution streak"/> <img src="./assets/activity/languages-indigo-bright.svg" width="49%" alt="Top languages in my public non-fork repositories"/>
