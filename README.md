@@ -1,6 +1,6 @@
-![SUJAN D A · Project notebook](./repo-cover.svg)
+![SUJAN D A · Animated signal paths for LifeQuest and Sentinel Evidence](./repo-cover.svg)
 
-[Email me](mailto:dharmasujan19@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sujan-dharma-a8730336b/) · [GitHub repositories](https://github.com/sujan28-rgb?tab=repositories) &nbsp; ![Profile views](https://komarev.com/ghpvc/?username=sujan28-rgb&label=PROFILE%20VIEWS&color=24584d&style=flat-square)
+[Email me](mailto:dharmasujan19@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sujan-dharma-a8730336b/) · [GitHub repositories](https://github.com/sujan28-rgb?tab=repositories) &nbsp; ![Profile views](https://komarev.com/ghpvc/?username=sujan28-rgb&label=PROFILE%20VIEWS&color=247b78&style=flat-square)
 
 ## About me
 

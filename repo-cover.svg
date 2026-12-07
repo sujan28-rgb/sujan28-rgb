@@ -1,6 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" role="img" aria-labelledby="t"><title id="t">SUJAN D A — Project notebook</title>
-<rect width="1000" height="290" fill="#f6f0df"/><path d="M35 41h930M35 252h930" stroke="#183c36" stroke-width="2"/>
-<g fill="#183c36"><text x="39" y="77" font-family="monospace" font-size="19" letter-spacing="3">PROJECT NOTEBOOK</text><text x="30" y="184" font-family="Georgia,serif" font-weight="bold" font-size="106" letter-spacing="-4">SUJAN D A</text><text x="39" y="225" font-family="Georgia,serif" font-size="25" font-style="italic">Game mechanics, interfaces and evidence.</text></g>
-<defs><pattern id="ink" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0v8" stroke="#183c36" stroke-width="3"/></pattern></defs>
-<style>@keyframes register{from{transform:translate(10px,-5px)}to{transform:translate(0,0)}}@media(prefers-reduced-motion:no-preference){.plate{animation:register 1.5s ease-out both}}</style>
-<circle cx="823" cy="145" r="86" fill="#c45532"/><g class="plate"><circle cx="793" cy="148" r="82" fill="url(#ink)"/></g><circle cx="822" cy="145" r="33" fill="#f6f0df"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 272" role="img" aria-labelledby="title desc">
+<title id="title">SUJAN D A</title><desc id="desc">Two animated signal paths show how LifeQuest turns a completed task into XP and Sentinel Evidence turns an event into a stored record.</desc>
+<defs>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#28454f"/></pattern>
+  <linearGradient id="board"><stop stop-color="#091820"/><stop offset="1" stop-color="#0d232c"/></linearGradient>
+  <path id="quest" d="M508 116h72l25-25h64l29 29h207"/>
+  <path id="event" d="M508 192h96l24-24h111l24 24h142"/>
+</defs>
+<style>@keyframes packet{0%{stroke-dashoffset:15;opacity:0}8%{opacity:1}90%{opacity:1}100%{stroke-dashoffset:-450;opacity:0}}.trace{opacity:0;stroke-dasharray:15 500;stroke-linecap:round}@media(prefers-reduced-motion:no-preference){.trace{animation:packet 4.8s linear infinite}.later{animation-delay:-2.4s}}</style>
+<rect width="1000" height="272" rx="14" fill="url(#board)"/><rect x="456" y="1" width="543" height="270" rx="14" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif"><path d="M44 62h32" stroke="#54e6d1" stroke-width="4"/><text x="42" y="145" fill="#f1f8f9" font-weight="700" font-size="71" letter-spacing="-2">SUJAN D A</text>
+<text x="45" y="188" fill="#afc7ce" font-size="21">Game mechanics &amp; event systems</text></g>
+<g font-family="Consolas,monospace" font-size="18"><text x="500" y="66" fill="#72edd7">LifeQuest</text><text x="923" y="66" text-anchor="end" fill="#b8d1da">task → XP</text><text x="500" y="235" fill="#ffbc71">Sentinel Evidence</text><text x="923" y="235" text-anchor="end" fill="#b8d1da">event → record</text></g>
+<g fill="none" stroke-width="2"><use href="#quest" stroke="#398579"/><use href="#event" stroke="#946e49"/></g>
+<g fill="none" stroke-width="4"><use class="trace" href="#quest" stroke="#81ffeb"/><use class="trace later" href="#event" stroke="#ffd399"/></g>
+<g fill="#102530" stroke-width="3"><circle cx="508" cy="116" r="6" stroke="#54e6d1"/><circle cx="905" cy="120" r="6" stroke="#54e6d1"/><circle cx="508" cy="192" r="6" stroke="#ffbc71"/><circle cx="905" cy="192" r="6" stroke="#ffbc71"/></g></svg>
