@@ -2,7 +2,7 @@
 
 I build web apps in Coimbatore. In **LifeQuest**, a habit earns XP. In **Sentinel Evidence**, a team project, my focus was getting Windows telemetry into a form the team could investigate.
 
-## Selected work
+## Projects and repositories
 
 <table>
 <tr>
@@ -41,11 +41,50 @@ I build web apps in Coimbatore. In **LifeQuest**, a habit earns XP. In **Sentine
 <p><a href="https://github.com/sujan28-rgb/ArtisanWorkspace"><strong>➜ Explore repository</strong></a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sujan28-rgb/Root-access"><img src="./assets/cards/brief.svg" width="100%" alt="Evidence Blueprint"/></a>
+<h3>Evidence Blueprint</h3>
+<p><em>A design brief for Sentinel Evidence</em></p>
+<p>The brief maps the journey from a Windows event to a claim a reviewer can check. Read it alongside the team implementation to see how the evidence model fits together.</p>
+<p><img src="./assets/stack/markdown.svg" height="24" alt="Markdown"/></p>
+<p><a href="https://github.com/sujan28-rgb/Root-access"><strong>➜ Explore repository</strong></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/sujan28-rgb/README-Template"><img src="./assets/cards/template.svg" width="100%" alt="README Template"/></a>
+<h3>README Template</h3>
+<p><em>A reusable starting point for project documentation</em></p>
+<p>This fork of Best-README-Template pairs a blank starter with a worked example. Pick the sections your project needs, then use the included issue templates for feedback.</p>
+<p><img src="./assets/stack/markdown.svg" height="24" alt="Markdown"/></p>
+<p><a href="https://github.com/sujan28-rgb/README-Template"><strong>➜ Explore repository</strong></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sujan28-rgb/LeetCode-Solution"><img src="./assets/cards/leetcode.svg" width="100%" alt="LeetCode Practice"/></a>
+<h3>LeetCode Practice</h3>
+<p><em>A workspace for algorithm practice</em></p>
+<p>This collection is at its starting point. The README marks the spot for my first published solution.</p>
+<p><img src="./assets/stack/leetcode.svg" height="24" alt="LeetCode"/></p>
+<p><a href="https://github.com/sujan28-rgb/LeetCode-Solution"><strong>➜ Explore repository</strong></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/sujan28-rgb/New-init-repo"><img src="./assets/cards/first.svg" width="100%" alt="First Commit"/></a>
+<h3>First Commit</h3>
+<p><em>My first HTML paragraph</em></p>
+<p>Open index1.html to see the single paragraph that started this repository. It’s a small snapshot of where my web projects began.</p>
+<p><img src="./assets/stack/html5.svg" height="24" alt="HTML"/></p>
+<p><a href="https://github.com/sujan28-rgb/New-init-repo"><strong>➜ Explore repository</strong></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sujan28-rgb/sujan28-rgb"><img src="./assets/cards/profile.svg" width="100%" alt="Profile Gallery"/></a>
+<h3>Profile Gallery</h3>
+<p><em>The source for this GitHub profile</em></p>
+<p>Explore the Markdown layout and the SVG artwork behind these cards. Each illustration carries its own animation and a reduced-motion setting.</p>
+<p><img src="./assets/stack/markdown.svg" height="24" alt="Markdown"/> <img src="./assets/stack/svg.svg" height="24" alt="SVG"/> <img src="./assets/stack/css3.svg" height="24" alt="CSS"/></p>
+<p><a href="https://github.com/sujan28-rgb/sujan28-rgb"><strong>➜ Explore repository</strong></a></p>
+</td>
+</tr>
 </table>
-
-## More repositories
-
-- [Sentinel Evidence design brief](https://github.com/sujan28-rgb/Root-access) — the investigation system on paper.
-- [README Template](https://github.com/sujan28-rgb/README-Template) — a reusable project documentation starter.
-- [LeetCode](https://github.com/sujan28-rgb/LeetCode-Solution) — a starting point for algorithm practice.
-- [First commit](https://github.com/sujan28-rgb/New-init-repo) — my first HTML paragraph.
