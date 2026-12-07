@@ -3,7 +3,11 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/sujan-dharma-a8730336b/"><img src="./assets/header/linkedin.svg" alt="Connect on LinkedIn"/></a>
   &nbsp;
+  <a href="mailto:dharmasujan19@gmail.com"><img src="./assets/header/email.svg" alt="Email SUJAN D A"/></a>
+  &nbsp;
   <a href="https://github.com/sujan28-rgb?tab=repositories"><img src="./assets/header/github.svg" alt="Browse my GitHub repositories"/></a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=sujan28-rgb&amp;label=PROFILE%20VIEWS&amp;color=6857c9&amp;style=flat-square" height="34" alt="Profile views"/>
 </p>
 
 ---
