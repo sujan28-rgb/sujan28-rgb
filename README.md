@@ -1,6 +1,6 @@
 ![SUJAN D A · Cybersecurity Analyst · AI & LLMs](./assets/header/sujan-signature.svg)
 
-[Email me](mailto:dharmasujan19@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sujan-dharma-a8730336b/) · [GitHub repositories](https://github.com/sujan28-rgb?tab=repositories) &nbsp; ![Profile views](https://komarev.com/ghpvc/?username=sujan28-rgb&label=PROFILE%20VIEWS&color=506849&style=flat-square)
+[Email me](mailto:dharmasujan19@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sujan-dharma-a8730336b/) · [GitHub repositories](https://github.com/sujan28-rgb?tab=repositories) &nbsp; ![Profile views](https://komarev.com/ghpvc/?username=sujan28-rgb&label=PROFILE%20VIEWS&color=585e99&style=flat-square)
 
 ## About me
 
