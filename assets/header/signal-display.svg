@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 265" role="img" aria-labelledby="title desc">
+  <title id="title">SUJAN D A</title>
+  <desc id="desc">A dark oscilloscope display with two animated traces for LifeQuest and Sentinel Evidence.</desc>
+  <defs>
+    <linearGradient id="screen"><stop stop-color="#091018"/><stop offset="1" stop-color="#102630"/></linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#25424b" stroke-width=".8"/></pattern>
+    <path id="xp" pathLength="1000" d="M540 116h43v-9h36V96h48V86h59V73h45V59h49V48h113"/>
+    <path id="events" pathLength="1000" d="M540 197h38l8-12 9 23 9-49 10 38h50l7-10 7 18 9-35 8 27h65l9-16 9 27 9-52 10 41h135"/>
+  </defs>
+  <style>
+    @keyframes sweep {from{stroke-dashoffset:45}to{stroke-dashoffset:-1000}}
+    @media(prefers-reduced-motion:no-preference){.pulse{stroke-dasharray:45 1000;animation:sweep 4.8s linear infinite}.second{animation-delay:-2.4s}}
+    @media(prefers-reduced-motion:reduce){.pulse{display:none}}
+  </style>
+  <rect width="1000" height="265" rx="14" fill="url(#screen)"/>
+  <rect x="515" y="23" width="449" height="216" rx="7" fill="url(#grid)" stroke="#29434d"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <path d="M42 61h44" stroke="#63f5cf" stroke-width="4"/>
+    <text x="37" y="145" font-weight="700" font-size="78" letter-spacing="-2" fill="#effbff">SUJAN D A</text>
+    <text x="43" y="190" font-size="22" fill="#a8c1cc">Game mechanics &amp; event systems</text>
+  </g>
+  <g font-family="Consolas,monospace" font-size="15"><text x="540" y="53" fill="#83f3ce">LIFEQUEST / XP</text><text x="540" y="149" fill="#ffcc87">SENTINEL / EVENTS</text></g>
+  <g fill="none" stroke-linejoin="round" stroke-width="2">
+    <use href="#xp" stroke="#3fa78f"/><use href="#events" stroke="#b48958"/>
+    <use href="#xp" class="pulse" stroke="#a6ffe9" stroke-width="3"/>
+    <use href="#events" class="pulse second" stroke="#ffe1ad" stroke-width="3"/>
+  </g>
+</svg>
