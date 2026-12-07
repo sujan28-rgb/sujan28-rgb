@@ -4,7 +4,7 @@
   <style>
     @keyframes trace { from {stroke-dashoffset:0} to {stroke-dashoffset:-100} }
     .signal {opacity:0}
-    @media (prefers-reduced-motion:no-preference) { .signal {opacity:1;animation:trace 6.6s cubic-bezier(.32,.22,.68,.78) infinite} }
+    @media (prefers-reduced-motion:no-preference) { .signal {opacity:1;animation:trace 6.6s linear infinite} }
   </style>
   <rect width="1000" height="240" rx="12" fill="#171a1b"/>
   <text x="52" y="132" fill="#f6f4ed" font-family="Segoe UI,Arial,sans-serif" font-size="82" font-weight="650" letter-spacing="-3">SUJAN D A</text>
