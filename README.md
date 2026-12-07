@@ -115,3 +115,7 @@ class SujanDA:
 </td>
 </tr>
 </table>
+
+## GitHub activity
+
+[![Purple contribution skyline and GitHub stats for SUJAN D A](./assets/activity/skyline.svg)](https://github.com/sujan28-rgb?tab=overview)
