@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 466 192" role="img" aria-label="CONTRIBUTION STREAK">
-<defs><linearGradient id="panel"><stop stop-color="#0d2029"/><stop offset="1" stop-color="#0d2029"/></linearGradient></defs>
-<rect x="1" y="1" width="464" height="190" rx="14" fill="url(#panel)" stroke="#30515c"/>
-<g font-family="Segoe UI,Arial,sans-serif" fill="#f1f8f9">
-<text x="24" y="34" font-size="16" fill="#72edd7" letter-spacing="2">CONTRIBUTION STREAK</text>
-<text x="24" y="101" font-size="38" font-weight="700">1 day</text><text x="24" y="128" font-size="16" fill="#afc7ce">Current streak</text><text x="248" y="101" font-size="38" font-weight="700">3 days</text><text x="248" y="128" font-size="16" fill="#afc7ce">Best in this period</text>
-<text x="24" y="171" font-size="14" fill="#afc7ce">07 Dec 2025 – 07 Dec 2026</text></g></svg>
+<defs><linearGradient id="panel"><stop stop-color="#171a1b"/><stop offset="1" stop-color="#171a1b"/></linearGradient></defs>
+<rect x="1" y="1" width="464" height="190" rx="14" fill="url(#panel)" stroke="#343a36"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f6f4ed">
+<text x="24" y="34" font-size="16" fill="#bfefa1" letter-spacing="2">CONTRIBUTION STREAK</text>
+<text x="24" y="101" font-size="38" font-weight="700">1 day</text><text x="24" y="128" font-size="16" fill="#c2c9bf">Current streak</text><text x="248" y="101" font-size="38" font-weight="700">3 days</text><text x="248" y="128" font-size="16" fill="#c2c9bf">Best in this period</text>
+<text x="24" y="171" font-size="14" fill="#c2c9bf">07 Dec 2025 – 07 Dec 2026</text></g></svg>
