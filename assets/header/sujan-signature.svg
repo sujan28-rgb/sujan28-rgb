@@ -2,9 +2,9 @@
   <title id="title">SUJAN D A · Cybersecurity Analyst · AI &amp; LLMs</title>
   <desc id="desc">An ivory wordmark on charcoal beside a fingerprint-like letter S. A lime signal travels along its center line.</desc>
   <style>
-    @keyframes trace { 0% {stroke-dashoffset:12;opacity:0} 10%,75% {opacity:1} 90%,100% {stroke-dashoffset:-100;opacity:0} }
+    @keyframes trace { 0% {stroke-dashoffset:16;opacity:0} 6%,88% {opacity:1} 97%,100% {stroke-dashoffset:-100;opacity:0} }
     .signal {opacity:0}
-    @media (prefers-reduced-motion:no-preference) { .signal {animation:trace 6s ease-in-out infinite} }
+    @media (prefers-reduced-motion:no-preference) { .signal {animation:trace 5.4s linear infinite} }
   </style>
   <rect width="1000" height="240" rx="12" fill="#171a1b"/>
   <text x="52" y="132" fill="#f6f4ed" font-family="Segoe UI,Arial,sans-serif" font-size="82" font-weight="650" letter-spacing="-3">SUJAN D A</text>
@@ -14,6 +14,6 @@
     <use href="#s" transform="translate(-13 -13)"/><use href="#s" transform="translate(-7 -7)"/>
     <use href="#s" stroke="#bfefa1" stroke-width="2.5"/>
     <use href="#s" transform="translate(7 7)"/><use href="#s" transform="translate(13 13)"/>
-    <use class="signal" href="#s" stroke="#f6f4ed" stroke-width="4" stroke-dasharray="11 110"/>
+    <use class="signal" href="#s" stroke="#ffffff" stroke-width="5.5" stroke-dasharray="16 116"/>
   </g>
 </svg>
