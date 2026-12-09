@@ -4,7 +4,7 @@
 
 ## `whoami`
 
-I'm **SUJAN D A**, a cybersecurity analyst interested in AI and large language models. On the **Sentinel Evidence** team, I worked on turning raw Windows events into consistent SQLite records so an investigator can trace a finding back to its source. [Explore Sentinel Evidence](https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club)
+I'm **SUJAN D A**, interested in cybersecurity analysing and AI and large language models. On the **Sentinel Evidence** team, I worked on turning raw Windows events into consistent SQLite records so an investigator can trace a finding back to its source. [Explore Sentinel Evidence](https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club)
 
 I also built **LifeQuest**, where completing a task earns XP and gold. Its reward engine connects the difficulty of a task to what happens on the quest board. [Read the reward logic](https://github.com/sujan28-rgb/Web-development/blob/main/server/rpgEngine.ts)
 
