@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 364" role="img" aria-labelledby="title desc">
 <title id="title">GitHub activity · SUJAN D A</title>
-<desc id="desc">07 Dec 2025 – 10 Dec 2026. 75 contributions across 17 active days. Bars show weekly totals.</desc>
+<desc id="desc">07 Dec 2025 – 11 Dec 2026. 75 contributions across 17 active days. Bars show weekly totals.</desc>
 <style>
 @keyframes rise { from { transform:scaleY(.08) } to { transform:scaleY(1) } }
 @media (prefers-reduced-motion:no-preference) { .tower { animation:rise 0.85s ease-out backwards } }
@@ -8,7 +8,7 @@
 <defs><linearGradient id="bg"><stop stop-color="#101126"/><stop offset="1" stop-color="#101126"/></linearGradient></defs>
 <rect x="1" y="1" width="958" height="362" rx="14" fill="url(#bg)" stroke="#363952"/>
 <g font-family="Segoe UI,Arial,sans-serif"><text x="32" y="39" fill="#ff9e88" font-size="21">Weekly contributions</text>
-<text x="928" y="39" text-anchor="end" fill="#c1c3d9" font-size="15">07 Dec 2025 – 10 Dec 2026</text>
+<text x="928" y="39" text-anchor="end" fill="#c1c3d9" font-size="15">07 Dec 2025 – 11 Dec 2026</text>
 <text x="32" y="98" fill="#f5f4ff" font-size="39" font-weight="700">9</text><text x="32" y="124" fill="#c1c3d9" font-size="17">Public repositories</text>
 <text x="262" y="98" fill="#f5f4ff" font-size="39" font-weight="700">75</text><text x="262" y="124" fill="#c1c3d9" font-size="17">Contributions</text>
 <text x="492" y="98" fill="#f5f4ff" font-size="39" font-weight="700">17</text><text x="492" y="124" fill="#c1c3d9" font-size="17">Active days</text>
