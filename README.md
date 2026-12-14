@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/desktop/sujan-cover-mobile.svg">
-  <img src="./assets/desktop/sujan-cover.svg" width="100%" alt="Sujan D A’s desktop. The Profile window introduces me as a cybersecurity analyst interested in AI and large language models. The Terminal window lists Sentinel Evidence and LifeQuest.">
+  <source media="(max-width: 600px)" srcset="./assets/desktop/sujan-aurora-mobile.svg">
+  <img src="./assets/desktop/sujan-aurora.svg" width="100%" alt="Sujan D A’s desktop. The Profile window introduces me as a cybersecurity analyst interested in AI and large language models. The Terminal window lists Sentinel Evidence and LifeQuest.">
 </picture>
 
 <p align="center"><a href="#selected-projects"><img src="./assets/desktop/dock-projects.svg" width="58" alt="Selected projects"></a> <a href="https://github.com/sujan28-rgb/portfolio"><img src="./assets/desktop/dock-portfolio.svg" width="58" alt="Portfolio source"></a> <a href="https://www.linkedin.com/in/sujan-dharma-a8730336b/"><img src="./assets/desktop/dock-linkedin.svg" width="58" alt="LinkedIn profile"></a> <a href="mailto:dharmasujan19@gmail.com"><img src="./assets/desktop/dock-mail.svg" width="58" alt="Email Sujan"></a></p>

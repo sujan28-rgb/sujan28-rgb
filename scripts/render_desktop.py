@@ -58,7 +58,7 @@ def forest(width, height, seed, far):
     x = -12
     base = height*(.979 if far else 1.013)
     spacing = (5,9) if far else (9,18)
-    color = "#446673" if far else "#284753"
+    color = "#15283b" if far else "#0c1c2d"
     ground = " ".join(f"{u},{base + height*.034*sin(u/width*2*pi-.60)-1:.1f}" for u in range(-4,width+9,6))
     while x < width+12:
         y = base + height*.034*sin(x/width*2*pi-.60)
@@ -70,20 +70,58 @@ def forest(width, height, seed, far):
     return f'<g fill="{color}"><path d="M{ground}V{height+3}H-8Z"/>' + "".join(trees) + "</g>"
 
 
+def northern_lights(width, height):
+    """Draw a folded ribbon with a luminous lower edge and fine vertical rays."""
+    samples = []
+    for i in range(181):
+        s = i / 180
+        x = width * (1.12 * s - .06)
+        y = height * (.27 + .095 * sin(2*pi*s - .65)
+                      + .052 * sin(4*pi*s + .6) - .16 * sin(pi*s)**6)
+        length = height * (.12 + .12 * sin(2*pi*s - .5)**2)
+        samples.append((x, y, length))
+
+    def path(points):
+        return "M" + " ".join(f"{x:.1f},{y:.1f}" for x,y in points)
+
+    edge = [(x, y) for x,y,_ in samples]
+    top = [(x + length*.36, y-length) for x,y,length in reversed(samples)]
+    veil = path(edge + top) + "Z"
+    rays = []
+    for i,(x,y,length) in enumerate(samples):
+        strength = .15 + .40 * (.5 + .5*sin(i*.75 + sin(i*.21)))**2
+        rays.append(f'<path d="M{x:.1f},{y:.1f}q{length*.09:.1f},{-length*.55:.1f} {length*.36:.1f},{-length:.1f}" stroke-opacity="{strength:.2f}"/>')
+    return (f'<path d="{veil}" fill="url(#veil)" opacity=".75"/>'
+            f'<path d="{path(edge)}" fill="none" stroke="url(#ribbon)" stroke-width="17" opacity=".54" filter="url(#haze)"/>'
+            '<g fill="none" stroke="url(#ray)" stroke-width="1.25">' + "".join(rays) + '</g>'
+            f'<path d="{path(edge)}" fill="none" stroke="url(#ribbon)" stroke-width="2.1" opacity=".82" filter="url(#soft)"/>')
+
+
 def wallpaper(w, h):
-    ridges = [(.63,.11,1.5,"#b1c4cf"),(.70,.085,-.9,"#90adbc"),(.76,.082,1.7,"#7899ab"),(.83,.065,3.9,"#628493"),(.91,.043,1.2,"#517381")]
+    ridges = [(.65,.11,1.5,"#384662"),(.72,.085,-.9,"#303e59"),(.78,.082,1.7,"#293650"),(.84,.065,3.9,"#202f47"),(.92,.043,1.2,"#18283d")]
     layers = "".join(f'<path fill="{color}" d="{mountain_path(w,h,base,amount,phase,i)}"/>' for i,(base,amount,phase,color) in enumerate(ridges))
+    rng = Random(28)
+    stars = []
+    for _ in range(round(w*.21)):
+        x,y = rng.uniform(0,w), rng.uniform(30,h*.66)
+        radius,opacity = rng.uniform(.48,1.12),rng.uniform(.30,.85)
+        stars.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{radius:.2f}" opacity="{opacity:.2f}"/>')
     return f'''<defs>
-      <linearGradient id="sky" x1=".14" y1="0" x2=".68" y2="1"><stop stop-color="#a0b9ce"/><stop offset=".48" stop-color="#d9e0dd"/><stop offset="1" stop-color="#e6ccad"/></linearGradient>
-      <radialGradient id="sun"><stop stop-color="#fff2cf" stop-opacity=".88"/><stop offset="1" stop-color="#ffe9c6" stop-opacity="0"/></radialGradient>
+      <linearGradient id="sky" x1=".1" y1="0" x2=".55" y2="1"><stop stop-color="#09142b"/><stop offset=".42" stop-color="#142a47"/><stop offset=".72" stop-color="#3c4869"/><stop offset="1" stop-color="#777795"/></linearGradient>
+      <radialGradient id="airglow"><stop stop-color="#449a9e" stop-opacity=".58"/><stop offset="1" stop-color="#266f87" stop-opacity="0"/></radialGradient>
+      <linearGradient id="veil" x1="0" y1="0" x2=".08" y2="1"><stop stop-color="#305d91" stop-opacity="0"/><stop offset=".40" stop-color="#50b4ad" stop-opacity=".14"/><stop offset=".76" stop-color="#64d4b5" stop-opacity=".55"/><stop offset="1" stop-color="#8bf3cb" stop-opacity=".66"/></linearGradient>
+      <linearGradient id="ribbon"><stop stop-color="#648ac7"/><stop offset=".20" stop-color="#65c6dc"/><stop offset=".54" stop-color="#a0f4d1"/><stop offset=".80" stop-color="#68cfcc"/><stop offset="1" stop-color="#969bd8"/></linearGradient>
+      <linearGradient id="ray" x1="0" y1="1" x2=".16" y2="0"><stop stop-color="#cbffe5"/><stop offset=".45" stop-color="#76ddc6" stop-opacity=".56"/><stop offset="1" stop-color="#88a9ee" stop-opacity="0"/></linearGradient>
+      <filter id="haze" x="-15%" y="-55%" width="130%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+      <filter id="soft" x="-6%" y="-15%" width="112%" height="140%"><feGaussianBlur stdDeviation="1.45"/></filter>
       <filter id="shadow" x="-25%" y="-25%" width="155%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#18333f" flood-opacity=".3"/></filter>
       <path id="pine" d="M0-100 -7-74 -4-77 -13-57 -7-61 -19-39 -10-44 -25-19 -13-24 -29-6 -3-12 -3 6 3 6 3-12 28-6 13-24 23-19 10-44 18-39 7-61 12-57 4-77 7-74Z"/>
       <clipPath id="screen"><rect width="{w}" height="{h}" rx="13"/></clipPath>
     </defs>
     <rect width="{w}" height="{h}" fill="url(#sky)"/>
-    <ellipse cx="{w*.77:.1f}" cy="{h*.47:.1f}" rx="{w*.33:.1f}" ry="{h*.52:.1f}" fill="url(#sun)"/>
-    <circle cx="{w*.81:.1f}" cy="{h*.32:.1f}" r="{h*.047:.1f}" fill="#ffefd2" opacity=".75"/>
-    {layers}{forest(w,h,18,True)}{forest(w,h,34,False)}'''
+    <ellipse cx="{w*.59:.1f}" cy="{h*.29:.1f}" rx="{w*.54:.1f}" ry="{h*.46:.1f}" fill="url(#airglow)"/>
+    <g fill="#e2ecf5">{"".join(stars)}</g>
+    {northern_lights(w,h)}{layers}{forest(w,h,18,True)}{forest(w,h,34,False)}'''
 
 
 def menubar(w, compact):
@@ -147,7 +185,7 @@ for compact in (False,True):
     backdrop=wallpaper(w,h)
     defs,scene=backdrop.split("</defs>",1)
     art=defs+"</defs>"+f'<g clip-path="url(#screen)">{scene}{menubar(w,compact)}{profile_panel(compact)}{terminal_panel(compact)}</g>'
-    save("sujan-cover-mobile.svg" if compact else "sujan-cover.svg","Sujan’s desktop — Profile and Terminal",w,h,art)
+    save("sujan-aurora-mobile.svg" if compact else "sujan-aurora.svg","Sujan’s desktop — Profile and Terminal",w,h,art)
 
 
 def folder(accent):
