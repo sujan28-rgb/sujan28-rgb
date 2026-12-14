@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/desktop/whoami-desktop-mobile.svg">
-  <img src="./assets/desktop/whoami-desktop.svg" width="100%" alt="Sujan D A’s desktop. The Profile window introduces me as a cybersecurity analyst interested in AI and large language models. The whoami command introduces Sujan Dharma, a B.Tech student at Amrita Vishwa Vidyapeetham and AI Wing Trainee at the Intel IoT Club. The terminal also lists Sentinel Evidence and LifeQuest.">
+  <img src="./assets/desktop/whoami-desktop.svg" width="100%" alt="Sujan Dharma’s terminal profile in a dark glass theme with cyan and purple glow. B.Tech student at Amrita Vishwa Vidyapeetham, AI Wing Trainee at the Intel IoT Club, interested in cybersecurity, AI and large language models. Projects include Sentinel Evidence and LifeQuest.">
 </picture>
 
 <p align="center"><a href="#selected-projects"><img src="./assets/desktop/dock-projects.svg" width="58" alt="Selected projects"></a> <a href="https://github.com/sujan28-rgb/portfolio"><img src="./assets/desktop/dock-portfolio.svg" width="58" alt="Portfolio source"></a> <a href="https://www.linkedin.com/in/sujan-dharma-a8730336b/"><img src="./assets/desktop/dock-linkedin.svg" width="58" alt="LinkedIn profile"></a> <a href="mailto:dharmasujan19@gmail.com"><img src="./assets/desktop/dock-mail.svg" width="58" alt="Email Sujan"></a></p>

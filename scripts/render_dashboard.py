@@ -5,10 +5,10 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 from xml.etree import ElementTree as ET
 
-BG = "#2b3b47"
-TEXT = "#eff5f5"
-MUTED = "#b4cbd0"
-COLORS = ["#a9d7d6", "#71cc93", "#9cb8e8", "#c4a6dc", "#f8c45a", "#ff9e88"]
+BG = "#0c0d17"
+TEXT = "#f1effa"
+MUTED = "#aaa4c2"
+COLORS = ["#42e9ee", "#a887ff", "#79aaff", "#de92ee", "#f8c45a", "#ff9e88"]
 
 
 def text(x, y, value, size=16, color=TEXT, anchor="start"):
@@ -25,10 +25,12 @@ def frame(width, height, title):
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
         f'<title id="title">{escape(title)}</title>',
         '<desc id="desc">Daily contribution towers, language share by code bytes, and activity totals. Tower height is proportional to daily contributions. Radar uses a shared logarithmic scale.</desc>',
-        f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="13" fill="{BG}" stroke="#77939c"/>',
-        f'<path d="M2 30H{width-2}" stroke="#91a9b0" opacity=".31"/>',
+        '<defs><radialGradient id="aura"><stop stop-color="#6d35d0" stop-opacity=".22"/><stop offset="1" stop-color="#6d35d0" stop-opacity="0"/></radialGradient></defs>',
+        f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="13" fill="{BG}" stroke="#34304d"/>',
+        f'<ellipse cx="{width*.72}" cy="{height*.45}" rx="{width*.28}" ry="{height*.45}" fill="url(#aura)"/>',
+        f'<path d="M2 30H{width-2}" stroke="#75618e" opacity=".31"/>',
         '<g font-family="Segoe UI,Arial,sans-serif">',
-        '<circle cx="16" cy="15" r="4.6" fill="#ff796e"/><circle cx="31" cy="15" r="4.6" fill="#f8c45a"/><circle cx="46" cy="15" r="4.6" fill="#71cc93"/>',
+        '<circle cx="16" cy="15" r="4.6" fill="#ff796e"/><circle cx="31" cy="15" r="4.6" fill="#f8c45a"/><circle cx="46" cy="15" r="4.6" fill="#a887ff"/>',
         text(width / 2, 20, title, 13, MUTED, "middle"),
     ]
 
@@ -47,9 +49,9 @@ def skyline(weeks):
             top = [(px, py-height) for px, py in (a, b, c, d)]
             parts.append(f'<g><title>{day["date"]} · {count} contributions</title>')
             if count:
-                parts.append(polygon([top[1], top[2], c, b], "#528d8b"))
-                parts.append(polygon([top[2], top[3], d, c], "#3e706f"))
-            parts.append(polygon(top, "#a9d7d6" if count else "#344a56", "#5c7881"))
+                parts.append(polygon([top[1], top[2], c, b], "#347f9c"))
+                parts.append(polygon([top[2], top[3], d, c], "#384d85"))
+            parts.append(polygon(top, "#42e9ee" if count else "#171b30", "#3c4167"))
             parts.append("</g>")
     return "".join(parts)
 
@@ -61,7 +63,7 @@ def languages(sizes):
     if other:
         entries.append(("Other", other))
     total = sum(sizes.values())
-    parts.append('<circle cx="78" cy="118" r="57" fill="none" stroke="#415964" stroke-width="23"/>')
+    parts.append('<circle cx="78" cy="118" r="57" fill="none" stroke="#28243f" stroke-width="23"/>')
     offset = 0
     for i, (name, value) in enumerate(entries):
         share = value / total
@@ -92,13 +94,13 @@ def radar(collection):
     scale = max(1, max(log10(value + 1) for _, value in metrics))
     for fraction in (.25, .5, .75, 1):
         points = [(cx + radius*fraction*cos(a), cy + radius*fraction*sin(a)) for a in angles]
-        parts.append(polygon(points, "none", "#69858e"))
+        parts.append(polygon(points, "none", "#5c527b"))
     for angle in angles:
-        parts.append(f'<path d="M{cx} {cy}L{cx+radius*cos(angle)} {cy+radius*sin(angle)}" stroke="#69858e" stroke-width=".6"/>')
+        parts.append(f'<path d="M{cx} {cy}L{cx+radius*cos(angle)} {cy+radius*sin(angle)}" stroke="#5c527b" stroke-width=".6"/>')
     points = [(cx+radius*log10(value+1)/scale*cos(a), cy+radius*log10(value+1)/scale*sin(a)) for a, (_, value) in zip(angles, metrics)]
-    parts.append('<g fill-opacity=".35">' + polygon(points, "#71cc93", "#71cc93") + '</g>')
+    parts.append('<g fill-opacity=".35">' + polygon(points, "#a887ff", "#a887ff") + '</g>')
     for (label, value), angle, point in zip(metrics, angles, points):
-        parts.append(f'<circle cx="{point[0]}" cy="{point[1]}" r="3" fill="#a9d7d6"/>')
+        parts.append(f'<circle cx="{point[0]}" cy="{point[1]}" r="3" fill="#42e9ee"/>')
         lx, ly = cx + 104*cos(angle), cy + 97*sin(angle)
         anchor = "middle" if abs(cos(angle)) < .1 else ("start" if cos(angle) > 0 else "end")
         parts.append(text(round(lx, 2), round(ly, 2), f"{label} {value}", 12, MUTED, anchor))
@@ -119,7 +121,7 @@ def render_dashboard(user, sizes):
         width, height = (440, 890) if mobile else (880, 790)
         parts = frame(width, height, "Activity Monitor")
         parts += [text(26, 67, "GitHub contributions", 23), text(26, 93, period, 14, MUTED)]
-        parts.append(text(26, 132, f'{calendar["totalContributions"]:,} contributions', 23, "#a9d7d6"))
+        parts.append(text(26, 132, f'{calendar["totalContributions"]:,} contributions', 23, "#42e9ee"))
         parts.append(text(26, 157, f"{active} active days · {user['repositories']['totalCount']} public repositories", 14, MUTED))
         scale = .48 if mobile else 1
         parts.append(f'<g transform="translate(0 120) scale({scale})">{skyline(weeks)}</g>')
