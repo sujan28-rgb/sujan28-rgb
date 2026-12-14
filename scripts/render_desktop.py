@@ -52,9 +52,9 @@ def definitions():
 
 
 def type_terminal(rows, font):
-    """Reveal characters in reading order, then blink at the final prompt."""
+    """Type the transcript in reading order on a shared, repeating timeline."""
     inner = []
-    elapsed = 300
+    elapsed = 500
     for x, y, value, color in rows:
         if not value:
             elapsed += 180
@@ -62,15 +62,15 @@ def type_terminal(rows, font):
         characters = []
         for character in value:
             characters.append(
-                f'<tspan class="terminal-character" style="animation-delay:{elapsed}ms">'
+                f'<tspan class="terminal-character" style="--reveal:{elapsed}">'
                 f'{escape(character)}</tspan>'
             )
-            elapsed += 22
+            elapsed += 48
         inner.append(
             f'<text x="{x}" y="{y}" font-size="{font}" font-family="{MONO}" '
             f'fill="{color}" xml:space="preserve">{"".join(characters)}</text>'
         )
-        elapsed += 105
+        elapsed += 180
     return "".join(inner), elapsed
 
 
@@ -113,18 +113,26 @@ def hero(compact):
     prompt_x = 22 if compact else 420
     rows.append((prompt_x, cursor_y, "$", "#42e9ee"))
     inner, elapsed = type_terminal(rows, font)
-    inner += f'<rect class="cursor" x="{prompt_x+font*1.4:.1f}" y="{cursor_y-13}" width="8" height="16" fill="#42e9ee" style="animation-delay:{elapsed}ms,{elapsed+1}ms"/>'
-    inner += """<style>
-      @keyframes type-in {from {opacity:0} to {opacity:1}}
-      @keyframes blink {50% {opacity:0}}
-      @media (prefers-reduced-motion:no-preference) {
-        .terminal-character {animation:type-in 1ms step-end both}
-        .cursor {animation:type-in 1ms step-end backwards, blink 1.2s step-end 5}
-      }
-      @media (prefers-reduced-motion:reduce) {
-        .terminal-character,.cursor {animation:none}
-      }
+    inner += (
+        f'<g class="terminal-character" style="--reveal:{elapsed}">'
+        f'<rect class="cursor" x="{prompt_x+font*1.4:.1f}" y="{cursor_y-13}" '
+        'width="8" height="16" fill="#42e9ee"/></g>'
+    )
+    cycle = elapsed + 10000
+    animation = f"""<style>
+      @keyframes type-in {{from {{opacity:0}} to {{opacity:1}}}}
+      @keyframes blink {{50% {{opacity:0}}}}
+      @supports (animation-timing-function: linear(0, 1)) {{
+        @media (prefers-reduced-motion:no-preference) {{
+          .terminal-character {{
+            --reveal-point: calc(var(--reveal) * 100% / {cycle});
+            animation: type-in {cycle}ms linear(0 0%, 0 var(--reveal-point), 1 var(--reveal-point), 1 100%) infinite;
+          }}
+          .cursor {{animation: blink 1.2s step-end infinite}}
+        }}
+      }}
     </style>"""
+    inner = animation + inner
     background += f'<path d="M{x} {y}H{x+tw}" stroke="url(#edge)" stroke-width="3"/>'
     background += shell(x,y,tw,th,"sujan@github ~ terminal",inner,bar=36,body="url(#glass)")
     background += f'<path d="M{x+20} {y+th}H{x+tw-20}" stroke="url(#edge)" stroke-width="2"/>'
