@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="160" viewBox="0 0 330 160" role="img" aria-labelledby="title">
+  <title id="title">LifeQuest</title>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif"><g transform="translate(0 0)">
+      <rect x=".8" y=".8" width="328.4" height="158.4" rx="13" fill="#293b46" fill-opacity=".97" stroke="#77939c" stroke-width="1.5"/>
+      <path d="M2 29H328" stroke="#91a9b0" opacity=".31"/>
+      <circle cx="16.0" cy="14.5" r="4.6" fill="#ff796e"/><circle cx="30.7" cy="14.5" r="4.6" fill="#f8c45a"/><circle cx="45.4" cy="14.5" r="4.6" fill="#71cc93"/><text x="165.0" y="19.1" fill="#d7e4e7" font-size="13" font-weight="550" text-anchor="middle">Quest log</text>
+      <g transform="translate(22 56)" stroke-linejoin="round">
+      <path d="M1 8q0-4 4-4h13l5 5h20q4 0 4 4v20H1Z" fill="#ecc995" opacity=".7"/>
+      <path d="M1 15h46l-2 20q0 3-4 3H6q-4 0-4-3z" fill="#ecc995"/>
+      <path d="M4 17h39" stroke="#fff" opacity=".45"/>
+    </g><text x="82" y="78" fill="#eaf2f3" font-size="23" font-weight="700" text-anchor="start">LifeQuest</text><text x="22" y="119" fill="#e0eaec" font-size="16" font-weight="400" text-anchor="start">Turn a completed habit into XP.</text><text x="22" y="144" fill="#bed0d6" font-size="14" font-weight="400" text-anchor="start" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace">React · TypeScript · Node.js</text>
+    </g></g>
+</svg>

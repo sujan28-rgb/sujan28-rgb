@@ -1,15 +1,15 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/identity/sujan-cover-mobile.svg">
-  <img src="./assets/identity/sujan-cover.svg" width="100%" alt="Sujan D A’s desktop. The Profile window introduces me as a cybersecurity analyst interested in AI and large language models. The Terminal window lists Sentinel Evidence and LifeQuest.">
+  <source media="(max-width: 600px)" srcset="./assets/desktop/sujan-cover-mobile.svg">
+  <img src="./assets/desktop/sujan-cover.svg" width="100%" alt="Sujan D A’s desktop. The Profile window introduces me as a cybersecurity analyst interested in AI and large language models. The Terminal window lists Sentinel Evidence and LifeQuest.">
 </picture>
 
-<p align="center"><a href="#selected-projects"><img src="./assets/identity/dock-projects.svg" width="58" alt="Selected projects"></a> <a href="https://github.com/sujan28-rgb/portfolio"><img src="./assets/identity/dock-portfolio.svg" width="58" alt="Portfolio source"></a> <a href="https://www.linkedin.com/in/sujan-dharma-a8730336b/"><img src="./assets/identity/dock-linkedin.svg" width="58" alt="LinkedIn profile"></a> <a href="mailto:dharmasujan19@gmail.com"><img src="./assets/identity/dock-mail.svg" width="58" alt="Email Sujan"></a></p>
+<p align="center"><a href="#selected-projects"><img src="./assets/desktop/dock-projects.svg" width="58" alt="Selected projects"></a> <a href="https://github.com/sujan28-rgb/portfolio"><img src="./assets/desktop/dock-portfolio.svg" width="58" alt="Portfolio source"></a> <a href="https://www.linkedin.com/in/sujan-dharma-a8730336b/"><img src="./assets/desktop/dock-linkedin.svg" width="58" alt="LinkedIn profile"></a> <a href="mailto:dharmasujan19@gmail.com"><img src="./assets/desktop/dock-mail.svg" width="58" alt="Email Sujan"></a></p>
 
 ## Selected projects
 
 <p>
-  <a href="https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club"><img src="./assets/identity/evidence.svg" width="330" alt="Explore Sentinel Evidence, the team project that traces findings to Windows events. Python, FastAPI and SQLite."></a>
-  <a href="https://github.com/sujan28-rgb/Web-development"><img src="./assets/identity/quest.svg" width="330" alt="Explore LifeQuest, my RPG habit tracker. React, TypeScript and Node.js."></a>
+  <a href="https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club"><img src="./assets/desktop/evidence.svg" width="330" alt="Explore Sentinel Evidence, the team project that traces findings to Windows events. Python, FastAPI and SQLite."></a>
+  <a href="https://github.com/sujan28-rgb/Web-development"><img src="./assets/desktop/quest.svg" width="330" alt="Explore LifeQuest, my RPG habit tracker. React, TypeScript and Node.js."></a>
 </p>
 
 - **Sentinel Evidence** — I built the intake and normalization code that stores Windows events in SQLite so investigators can trace each finding to its source. [Read the architecture](https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club/blob/main/docs/architecture-spec.md)
@@ -18,8 +18,8 @@
 ## Toolkit
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/identity/toolkit-mobile.svg">
-  <img src="./assets/identity/toolkit.svg" width="100%" alt="System Information. Security: Windows event logs, normalization and evidence tracing. Languages: Python, TypeScript, JavaScript and SQL. Web: React, HTML, CSS, Tailwind CSS, Node.js and FastAPI. Storage: SQLite, PostgreSQL and MongoDB.">
+  <source media="(max-width: 600px)" srcset="./assets/desktop/toolkit-mobile.svg">
+  <img src="./assets/desktop/toolkit.svg" width="100%" alt="System Information. Security: Windows event logs, normalization and evidence tracing. Languages: Python, TypeScript, JavaScript and SQL. Web: React, HTML, CSS, Tailwind CSS, Node.js and FastAPI. Storage: SQLite, PostgreSQL and MongoDB.">
 </picture>
 
 <details>
