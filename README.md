@@ -10,9 +10,9 @@
 
 I’m SUJAN D A. I’m studying for a B.Tech at Amrita Vishwa Vidyapeetham and joined the Intel IoT Club in October 2026 as an AI Wing Trainee.
 
-I’m interested in how local AI can help people investigate security events. On Sentinel, I worked on turning Windows events into records an investigator can trace. Our team was one of 32 to qualify for Round 2 of Hacktoberfest Hack Day Coimbatore 2026.
+I’m interested in cybersecurity, especially how teams identify security risks and investigate incidents. I’m putting what I’ve learned into practice through hands-on cybersecurity projects.
 
-I’ve also completed Google’s *Foundations of Cybersecurity* and *Play It Safe: Manage Security Risks* courses. [View my LinkedIn profile](https://www.linkedin.com/in/sujan-dharma-a8730336b/)
+I’ve completed Google’s *Foundations of Cybersecurity* and *Play It Safe: Manage Security Risks* courses. [View my LinkedIn profile](https://www.linkedin.com/in/sujan-dharma-a8730336b/)
 
 </details>
 
