@@ -58,13 +58,9 @@ I’ve also completed Google’s *Foundations of Cybersecurity* and *Play It Saf
 
 </details>
 
-<details>
-<summary><strong>GitHub activity and languages</strong></summary>
+## GitHub activity
 
-<p><img src="./assets/activity/weekly-indigo-bright.svg" width="100%" alt="Weekly GitHub contributions and repository activity"></p>
-<p>
-  <img src="./assets/activity/streak-indigo-bright.svg" width="360" alt="Current and best contribution streak">
-  <img src="./assets/activity/languages-indigo-bright.svg" width="360" alt="Top languages in my public non-fork repositories">
-</p>
-
-</details>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/activity/desktop-mobile.svg">
+  <img src="./assets/activity/desktop.svg" width="100%" alt="Activity Monitor. Daily 3D contribution towers, language share in public non-fork repositories, and a radar of commits, issues, pull requests, reviews and repository contributions. Updated daily.">
+</picture>

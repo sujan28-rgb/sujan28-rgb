@@ -1,5 +1,10 @@
 name: Refresh profile activity
 on:
+  push:
+    paths:
+      - 'scripts/render_activity.py'
+      - 'scripts/render_dashboard.py'
+      - '.github/workflows/profile-activity.yml'
   schedule:
     - cron: '23 4 * * *'
   workflow_dispatch:

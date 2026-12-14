@@ -12,6 +12,11 @@ query = """
   user(login: "sujan28-rgb") {
     repositories(privacy: PUBLIC, ownerAffiliations: OWNER) { totalCount }
     contributionsCollection {
+      totalCommitContributions
+      totalIssueContributions
+      totalPullRequestContributions
+      totalPullRequestReviewContributions
+      totalRepositoryContributions
       contributionCalendar {
         totalContributions
         weeks { contributionDays { date weekday contributionCount contributionLevel } }
@@ -113,3 +118,6 @@ for i, (language, size) in enumerate(sizes.most_common(4)):
 if not bars:
     bars.append('<text x="24" y="94" font-size="16">No language data available yet.</text>')
 write_card("languages", panel("TOP LANGUAGES", "".join(bars), "Share of code bytes in public, non-fork repositories"))
+
+from render_dashboard import render_dashboard
+render_dashboard(user, sizes)
