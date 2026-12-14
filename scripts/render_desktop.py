@@ -132,24 +132,75 @@ for name,title,caption,sub,stack,accent in [
     save(name,title,330,160,shell(0,0,330,160,caption,inner,body="url(#glass)"))
 
 
-toolkit=[
-    ("Security","Windows events · Normalization · Evidence tracing"),
-    ("Languages","Python · TypeScript · JavaScript · SQL"),
-    ("Web","React · HTML · CSS · Tailwind CSS · Node.js · FastAPI"),
-    ("Storage","SQLite · PostgreSQL · MongoDB"),
+
+TOOLKIT_ICONS = {
+    "Windows events": "windows11-original.svg",
+    "Python": "python-indigo.svg",
+    "TypeScript": "typescript-indigo.svg",
+    "JavaScript": "javascript-indigo.svg",
+    "React": "react-indigo.svg",
+    "HTML": "html5-indigo.svg",
+    "CSS": "css3-indigo.svg",
+    "Tailwind CSS": "tailwindcss-original.svg",
+    "Node.js": "nodejs-indigo.svg",
+    "FastAPI": "fastapi-indigo.svg",
+    "SQLite": "sqlite-indigo.svg",
+    "PostgreSQL": "postgresql-original.svg",
+    "MongoDB": "mongodb-original.svg",
+}
+TOOLKIT_SYMBOLS = {
+    "SQL": '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/>',
+    "Normalization": '<path d="M3 6h18M3 12h18M3 18h18"/><circle cx="8" cy="6" r="2" fill="#11121f"/><circle cx="16" cy="12" r="2" fill="#11121f"/><circle cx="10" cy="18" r="2" fill="#11121f"/>',
+    "Evidence tracing": '<path d="M13 3H4v18h9M7 7h4M7 11h3"/><circle cx="15" cy="12" r="4"/><path d="m18 15 4 5"/>',
+}
+
+
+def toolkit_icon(name, x, y):
+    if name in TOOLKIT_SYMBOLS:
+        return f'<svg x="{x}" y="{y}" width="22" height="22" viewBox="0 0 24 24"><g fill="none" stroke="#b997ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{TOOLKIT_SYMBOLS[name]}</g></svg>'
+    path = OUTPUT.parent / "stack" / TOOLKIT_ICONS[name]
+    root = ElementTree.parse(path).getroot()
+    # Existing stack badges contain a nested SVG with the original tool logo.
+    nested = root.find("{http://www.w3.org/2000/svg}svg")
+    icon = nested if nested is not None else root
+    icon.set("x", str(x))
+    icon.set("y", str(y))
+    icon.set("width", "22")
+    icon.set("height", "22")
+    return ElementTree.tostring(icon, encoding="unicode")
+
+
+toolkit = [
+    ("Security", ["Windows events", "Normalization", "Evidence tracing"]),
+    ("Languages", ["Python", "TypeScript", "JavaScript", "SQL"]),
+    ("Web", ["React", "HTML", "CSS", "Tailwind CSS", "Node.js", "FastAPI"]),
+    ("Storage", ["SQLite", "PostgreSQL", "MongoDB"]),
 ]
-for compact in (False,True):
-    w,h=(400,331) if compact else (880,202)
-    inner=''
-    for i,(key,value) in enumerate(toolkit):
-        y=(53+i*68) if compact else (64+i*36)
-        inner+=label(20 if compact else 30,y,key,15 if compact else 17,"#42e9ee",600,mono=True)
-        if compact:
-            lines={"Security":["Windows events · Normalization","Evidence tracing"],"Web":["React · HTML · CSS · Tailwind CSS","Node.js · FastAPI"]}.get(key,[value])
-            inner+="".join(label(20,y+21+19*j,line,16,"#f1effa") for j,line in enumerate(lines))
-        else:
-            inner+=label(178,y,value,20,"#f1effa")
-    save("toolkit-mobile.svg" if compact else "toolkit.svg","System Information — Sujan’s toolkit",w,h,shell(0,0,w,h,"System Information",inner,body="url(#glass)"))
+for compact in (False, True):
+    width = 400 if compact else 880
+    start_x = 20 if compact else 178
+    y = 48
+    parts = []
+    for category, items in toolkit:
+        parts.append(label(20 if compact else 30, y+18, category, 15 if compact else 17, "#42e9ee", 600, mono=True))
+        chip_y = y+30 if compact else y
+        x = start_x
+        for name in items:
+            chip_width = 44 + len(name)*8.5
+            if x + chip_width > width-20:
+                x = start_x
+                chip_y += 44
+            parts.append(f'<g><title>{escape(name)}</title><rect x="{x}" y="{chip_y}" width="{chip_width}" height="34" rx="8" fill="#121321" stroke="#302c46"/>')
+            parts.append(toolkit_icon(name, x+9, chip_y+6))
+            parts.append(label(x+38, chip_y+23, name, 16, "#f1effa"))
+            parts.append("</g>")
+            x += chip_width + 10
+        y = chip_y + 52
+    height = y + 2
+    save("toolkit-mobile.svg" if compact else "toolkit.svg",
+         "System Information — Sujan’s toolkit", width, height,
+         shell(0, 0, width, height, "System Information", "".join(parts), body="url(#glass)"))
+
 
 
 dock_apps=[
