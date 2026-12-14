@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="74" viewBox="0 0 62 74" role="img" aria-labelledby="title">
+  <title id="title">Projects</title>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif"><defs><linearGradient id="a" x2=".16" y2="1"><stop stop-color="#64bef1"/><stop offset="1" stop-color="#317bcc"/></linearGradient></defs><rect x=".5" y=".5" width="61" height="73" rx="11" fill="#e4eaed" stroke="#a3b5be"/><g transform="translate(4 -2)"><rect x="8" y="11" width="38" height="38" rx="10" fill="url(#a)"/><path d="M14 23h9l4 4h12v12H14z" fill="#fff"/><path d="M14 29h25" stroke="#5098cf"/></g><text x="31" y="63" fill="#263641" font-size="11.5" font-weight="650" text-anchor="middle">Projects</text></g>
+</svg>

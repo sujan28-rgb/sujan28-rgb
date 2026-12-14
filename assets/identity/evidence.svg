@@ -1,20 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="160" viewBox="0 0 330 160" role="img" aria-labelledby="title">
   <title id="title">Sentinel Evidence</title>
-  <defs>
-    <linearGradient id="paper" x2=".9" y2="1"><stop stop-color="#12363c"/><stop offset="1" stop-color="#18252f"/></linearGradient>
-    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#fff" opacity=".13"/></pattern>
-    <clipPath id="square"><rect width="144" height="144" rx="18"/></clipPath>
-  </defs>
-  <g clip-path="url(#square)">
-    <rect width="144" height="144" fill="url(#paper)"/><rect width="144" height="144" fill="url(#grid)"/>
-    
-    <g stroke-linejoin="round" stroke-width="1.8">
-      <path d="m20 86 48-25 56 29-49 26z" fill="#1b4750" stroke="#67a8b0"/>
-      <path d="m20 75 48-25 56 29-49 26z" fill="#2a5761" stroke="#86c4cb"/>
-      <path d="m20 64 48-25 56 29-49 26z" fill="#24444c" stroke="#bce9e8"/>
-      <path d="m36 64 15-8 11 6 12-6 17 9 16-8" fill="none" stroke="#8ce4d5"/>
-      <g fill="#cef7dc" stroke="#24444c"><circle cx="36" cy="64" r="3.4"/><circle cx="62" cy="62" r="3.4"/><circle cx="91" cy="65" r="3.4"/></g>
-      <path d="M93 58V31m-6 6 6-6 6 6" fill="none" stroke="#f8c995"/>
-    </g>
-  </g>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif"><g transform="translate(0 0)">
+      <rect x=".8" y=".8" width="328.4" height="158.4" rx="13" fill="#293b46" fill-opacity=".97" stroke="#77939c" stroke-width="1.5"/>
+      <path d="M2 29H328" stroke="#91a9b0" opacity=".31"/>
+      <circle cx="16.0" cy="14.5" r="4.6" fill="#ff796e"/><circle cx="30.7" cy="14.5" r="4.6" fill="#f8c45a"/><circle cx="45.4" cy="14.5" r="4.6" fill="#71cc93"/><text x="165.0" y="19.1" fill="#d7e4e7" font-size="13" font-weight="550" text-anchor="middle">Console</text>
+      <g transform="translate(22 56)" stroke-linejoin="round">
+      <path d="M1 8q0-4 4-4h13l5 5h20q4 0 4 4v20H1Z" fill="#8ed2d5" opacity=".7"/>
+      <path d="M1 15h46l-2 20q0 3-4 3H6q-4 0-4-3z" fill="#8ed2d5"/>
+      <path d="M4 17h39" stroke="#fff" opacity=".45"/>
+    </g><text x="82" y="78" fill="#eaf2f3" font-size="23" font-weight="700" text-anchor="start">Sentinel Evidence</text><text x="22" y="119" fill="#e0eaec" font-size="16" font-weight="400" text-anchor="start">Trace findings to Windows events.</text><text x="22" y="144" fill="#bed0d6" font-size="14" font-weight="400" text-anchor="start" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace">Python · FastAPI · SQLite</text>
+    </g></g>
 </svg>

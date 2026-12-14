@@ -1,42 +1,26 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/identity/sujan-cover-mobile.svg">
-  <img src="./assets/identity/sujan-cover.svg" width="100%" alt="Sujan D A — cybersecurity, AI and large language models">
+  <img src="./assets/identity/sujan-cover.svg" width="100%" alt="Sujan D A’s desktop. The Profile window introduces me as a cybersecurity analyst interested in AI and large language models. The Terminal window lists Sentinel Evidence and LifeQuest.">
 </picture>
 
-I’m a cybersecurity analyst in Coimbatore. I work with Windows event data and build web applications in Python and TypeScript.
-
-[Selected projects](#selected-projects) · [Toolkit](#toolkit) · [LinkedIn](https://www.linkedin.com/in/sujan-dharma-a8730336b/) · [Email me](mailto:dharmasujan19@gmail.com)
+<p align="center"><a href="#selected-projects"><img src="./assets/identity/dock-projects.svg" width="58" alt="Selected projects"></a> <a href="https://github.com/sujan28-rgb/portfolio"><img src="./assets/identity/dock-portfolio.svg" width="58" alt="Portfolio source"></a> <a href="https://www.linkedin.com/in/sujan-dharma-a8730336b/"><img src="./assets/identity/dock-linkedin.svg" width="58" alt="LinkedIn profile"></a> <a href="mailto:dharmasujan19@gmail.com"><img src="./assets/identity/dock-mail.svg" width="58" alt="Email Sujan"></a></p>
 
 ## Selected projects
 
-<a href="https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club"><img align="right" src="./assets/identity/evidence.svg" width="84" height="84" alt="Open the Sentinel Evidence repository"></a>
+<p>
+  <a href="https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club"><img src="./assets/identity/evidence.svg" width="330" alt="Explore Sentinel Evidence, the team project that traces findings to Windows events. Python, FastAPI and SQLite."></a>
+  <a href="https://github.com/sujan28-rgb/Web-development"><img src="./assets/identity/quest.svg" width="330" alt="Explore LifeQuest, my RPG habit tracker. React, TypeScript and Node.js."></a>
+</p>
 
-### Sentinel Evidence
-
-Trace an investigation finding back to the Windows event that supports it. On this team project, I built the intake and normalization code that stores those events in SQLite.
-
-**Python · FastAPI · SQLite**
-
-[Explore Sentinel Evidence](https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club) · [Read the architecture](https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club/blob/main/docs/architecture-spec.md)
-
----
-
-<a href="https://github.com/sujan28-rgb/Web-development"><img align="right" src="./assets/identity/quest.svg" width="84" height="84" alt="Open the LifeQuest repository"></a>
-
-### LifeQuest
-
-Finish a habit, earn gold, and level up a character. I built the reward system so both task difficulty and the length of a streak affect what a player earns.
-
-**React · TypeScript · Node.js**
-
-[Explore LifeQuest](https://github.com/sujan28-rgb/Web-development) · [Read the reward calculation](https://github.com/sujan28-rgb/Web-development/blob/main/server/rpgEngine.ts)
+- **Sentinel Evidence** — I built the intake and normalization code that stores Windows events in SQLite so investigators can trace each finding to its source. [Read the architecture](https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club/blob/main/docs/architecture-spec.md)
+- **LifeQuest** — I built the reward system that turns a completed habit into XP and gold. Difficulty and streak length both affect the payout. [Read the reward calculation](https://github.com/sujan28-rgb/Web-development/blob/main/server/rpgEngine.ts)
 
 ## Toolkit
 
-- **Security analysis** — Windows event logs, event normalization, and evidence tracing.
-- **Languages** — Python, TypeScript, JavaScript, and SQL.
-- **Web development** — React, HTML, CSS, Tailwind CSS, Node.js, and FastAPI.
-- **Data storage** — SQLite, PostgreSQL, and MongoDB.
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/identity/toolkit-mobile.svg">
+  <img src="./assets/identity/toolkit.svg" width="100%" alt="System Information. Security: Windows event logs, normalization and evidence tracing. Languages: Python, TypeScript, JavaScript and SQL. Web: React, HTML, CSS, Tailwind CSS, Node.js and FastAPI. Storage: SQLite, PostgreSQL and MongoDB.">
+</picture>
 
 <details>
 <summary><strong>More projects and practice</strong></summary>

@@ -1,125 +1,199 @@
-from math import sin, cos, pi
+"""Render the SVGs used by the GitHub profile. Uses only the standard library."""
+
+from html import escape
+from math import cos, pi, sin
 from pathlib import Path
+from random import Random
 from xml.etree import ElementTree
 
 
-root = Path(__file__).resolve().parents[1]
-asset_dir = root / 'assets' / 'identity'
-asset_dir.mkdir(exist_ok=True, parents=True)
+OUTPUT = Path(__file__).resolve().parents[1] / "assets" / "identity"
+OUTPUT.mkdir(exist_ok=True, parents=True)
+SANS = "system-ui, -apple-system, 'Segoe UI', sans-serif"
+MONO = "ui-monospace, Consolas, 'Liberation Mono', monospace"
 
 
-def save(name, content):
-    ElementTree.fromstring(content)
-    (asset_dir / name).write_text(content.strip() + '\n', encoding='utf-8', newline='\n')
+def save(filename, title, width, height, content):
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title">
+  <title id="title">{escape(title)}</title>
+  <g font-family="{SANS}">{content}</g>
+</svg>
+'''
+    ElementTree.fromstring(svg)
+    (OUTPUT / filename).write_text(svg, encoding="utf-8", newline="\n")
 
 
-def mix(start, end, t):
-    rgb = [round(int(start[i:i+2], 16) * (1-t) + int(end[i:i+2], 16) * t) for i in (0, 2, 4)]
-    return '#' + ''.join(f'{n:02x}' for n in rgb)
+def label(x, y, value, size, fill="#eaf2f3", weight=400, anchor="start", mono=False):
+    family = f' font-family="{MONO}"' if mono else ""
+    return f'<text x="{x}" y="{y}" fill="{fill}" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}"{family}>{escape(value)}</text>'
 
 
-# Each ring is a cross section of a bent tube. Paint the back rings first so
-# the intersecting arcs read as a single folded loop.
-def sculpture():
-    rings = []
-    for index in range(116):
-        t = 2 * pi * index / 116
-        x = 86 * sin(t) + 19 * sin(2*t + .3)
-        y = 70 * cos(t) - 20 * sin(2*t - .2)
-        z = .60 * sin(t + .3) + .55 * sin(2*t - .9)
-        angle = 28 + 88 * sin(t - .9)
-        rx = 49 + 13 * cos(t + .7)
-        ry = 24 + 7 * sin(2*t - .2)
-        color = mix('90d8ed', 'c8abff', (sin(t + .45) + 1) / 2)
-        if cos(t-2.5) > 0:
-            color = mix(color[1:], 'f3c38f', .9 * cos(t-2.5) ** 2)
-        fill = mix('18252f', color[1:], .14 + .12*(.5+.5*sin(t)))
-        rings.append((z, f'<ellipse cx="{x:.2f}" cy="{y:.2f}" rx="{rx:.2f}" ry="{ry:.2f}" transform="rotate({angle:.1f} {x:.2f} {y:.2f})" fill="{fill}" stroke="{color}" stroke-width="1.3"/>'))
-    return '\n'.join('      '+ring for _,ring in sorted(rings))
+def lights(x, y, radius=4.6):
+    return "".join(f'<circle cx="{x+i*(radius*3.2):.1f}" cy="{y}" r="{radius}" fill="{color}"/>' for i, color in enumerate(("#ff796e", "#f8c45a", "#71cc93")))
 
 
-def cover(compact):
-    width, height = (480, 226) if compact else (1000, 300)
-    label = 'mobile' if compact else 'desktop'
+def shell(x, y, w, h, caption, inner, bar=29, body="#24333c", shadow=False):
+    drop = ' filter="url(#shadow)"' if shadow else ""
+    return f'''<g transform="translate({x} {y})">
+      <rect x=".8" y=".8" width="{w-1.6}" height="{h-1.6}" rx="13" fill="{body}" fill-opacity=".97" stroke="#77939c" stroke-width="1.5"{drop}/>
+      <path d="M2 {bar}H{w-2}" stroke="#91a9b0" opacity=".31"/>
+      {lights(16,bar/2)}{label(w/2,bar/2+4.6,caption,13,"#d7e4e7",550,"middle")}
+      {inner}
+    </g>'''
+
+
+def mountain_path(width, height, baseline, amplitude, phase, seed):
+    random = Random(seed)
+    samples = []
+    for x in range(-5, width+9, 7):
+        s = x/width
+        y = height*(baseline + amplitude*(.57*sin(2*pi*s+phase)+.30*sin(4*pi*s+phase*.2)+.13*cos(8*pi*s-phase)))
+        samples.append(f"{x},{y+random.uniform(-.9,.9):.1f}")
+    return "M" + " ".join(samples) + f" L{width+6} {height+1} H-5Z"
+
+
+def forest(width, height, seed, far):
+    rng = Random(seed)
+    trees = []
+    x = -12
+    base = height*(.979 if far else 1.013)
+    spacing = (5,9) if far else (9,18)
+    color = "#446673" if far else "#284753"
+    ground = " ".join(f"{u},{base + height*.034*sin(u/width*2*pi-.60)-1:.1f}" for u in range(-4,width+9,6))
+    while x < width+12:
+        y = base + height*.034*sin(x/width*2*pi-.60)
+        tree_height = rng.uniform(.032,.084)*height*(1 if far else 1.15)
+        if not far:
+            tree_height *= 1 + .65 * abs(x/width-.5)*2
+        trees.append(f'<use href="#pine" transform="translate({x:.1f} {y:.1f}) scale({tree_height/100:.3f})"/>')
+        x += rng.uniform(*spacing)
+    return f'<g fill="{color}"><path d="M{ground}V{height+3}H-8Z"/>' + "".join(trees) + "</g>"
+
+
+def wallpaper(w, h):
+    ridges = [(.63,.11,1.5,"#b1c4cf"),(.70,.085,-.9,"#90adbc"),(.76,.082,1.7,"#7899ab"),(.83,.065,3.9,"#628493"),(.91,.043,1.2,"#517381")]
+    layers = "".join(f'<path fill="{color}" d="{mountain_path(w,h,base,amount,phase,i)}"/>' for i,(base,amount,phase,color) in enumerate(ridges))
+    return f'''<defs>
+      <linearGradient id="sky" x1=".14" y1="0" x2=".68" y2="1"><stop stop-color="#a0b9ce"/><stop offset=".48" stop-color="#d9e0dd"/><stop offset="1" stop-color="#e6ccad"/></linearGradient>
+      <radialGradient id="sun"><stop stop-color="#fff2cf" stop-opacity=".88"/><stop offset="1" stop-color="#ffe9c6" stop-opacity="0"/></radialGradient>
+      <filter id="shadow" x="-25%" y="-25%" width="155%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#18333f" flood-opacity=".3"/></filter>
+      <path id="pine" d="M0-100 -7-74 -4-77 -13-57 -7-61 -19-39 -10-44 -25-19 -13-24 -29-6 -3-12 -3 6 3 6 3-12 28-6 13-24 23-19 10-44 18-39 7-61 12-57 4-77 7-74Z"/>
+      <clipPath id="screen"><rect width="{w}" height="{h}" rx="13"/></clipPath>
+    </defs>
+    <rect width="{w}" height="{h}" fill="url(#sky)"/>
+    <ellipse cx="{w*.77:.1f}" cy="{h*.47:.1f}" rx="{w*.33:.1f}" ry="{h*.52:.1f}" fill="url(#sun)"/>
+    <circle cx="{w*.81:.1f}" cy="{h*.32:.1f}" r="{h*.047:.1f}" fill="#ffefd2" opacity=".75"/>
+    {layers}{forest(w,h,18,True)}{forest(w,h,34,False)}'''
+
+
+def menubar(w, compact):
+    return f'''<rect width="{w}" height="30" fill="#e9eeed" fill-opacity=".93"/>
+      <g transform="translate(14 7)" fill="none" stroke="#30434c" stroke-width="1.6" stroke-linejoin="round">
+        <rect width="22" height="15" rx="3"/><path d="m4 11 5-5 4 4 3-3 3 4"/>
+      </g>
+      {label(45,21,"Sujan’s desktop",15,"#263a44",650)}
+      {'' if compact else label(200,21,"Finder",14,"#344953",500)}
+      <g transform="translate({w-72} 8)" fill="none" stroke="#40515b" stroke-width="1.6" stroke-linecap="round">
+        <path d="M0 5q8-7 16 0M3 8q5-5 10 0m-7 3q2-2 4 0"/><circle cx="8" cy="13" r="1" fill="#40515b" stroke="none"/>
+        <rect x="31" y="2" width="18" height="10" rx="2"/><path d="M51 5v4"/><rect x="34" y="5" width="11" height="4" rx=".6" fill="#40515b" stroke="none"/>
+      </g>'''
+
+
+def avatar(cx,cy,r):
+    return f'''<g transform="translate({cx} {cy}) scale({r/36})">
+      <defs><clipPath id="avatarClip"><circle r="35"/></clipPath></defs>
+      <g clip-path="url(#avatarClip)">
+        <rect x="-36" y="-36" width="72" height="72" fill="#c9dbe0"/>
+        <circle cx="13" cy="-14" r="8" fill="#fff2d5"/>
+        <path d="m-39 12 22-20 8 5 9-13 15 18 8-5 21 17v27h-83z" fill="#829eae"/>
+        <path d="m-39 17 28-9 13 8 17-8 24 14v19h-82z" fill="#456b7c"/>
+        <path d="m-40 23 15-4 19 7 24-6 23 6v16h-81z" fill="#264754"/>
+      </g><circle r="35.3" fill="none" stroke="#cedbde" stroke-opacity=".85"/>
+    </g>'''
+
+
+def profile_panel(compact):
     if compact:
-        left, handle_y, name_y, role_y = 24, 44, 118, 164
-        name_size, handle_size, role_size = 56, 17, 19
-        art_position = 'translate(415 91) scale(.72) rotate(-15)'
-        role = '<tspan>Cybersecurity</tspan><tspan x="24" dy="25">AI &amp; large language models</tspan>'
-        fade = '.59'
-    else:
-        left, handle_y, name_y, role_y = 55, 71, 164, 221
-        name_size, handle_size, role_size = 91, 21, 28
-        art_position = 'translate(787 155) scale(1.42) rotate(-15)'
-        role = 'Cybersecurity · AI &amp; LLMs'
-        fade = '.51'
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-labelledby="title">
-  <title id="title">Sujan D A — cybersecurity, AI and large language models</title>
-  <defs>
-    <linearGradient id="background" x2="1" y2=".28">
-      <stop stop-color="#101b24"/><stop offset=".59" stop-color="#15252e"/><stop offset="1" stop-color="#282538"/>
-    </linearGradient>
-    <linearGradient id="reveal"><stop stop-color="white" stop-opacity="0"/><stop offset="{fade}" stop-color="white" stop-opacity="0"/><stop offset=".85" stop-color="white"/></linearGradient>
-    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#bdcbd3" opacity=".29"/></pattern>
-    <mask id="edge"><rect width="100%" height="100%" fill="url(#reveal)"/></mask>
-    <clipPath id="outer"><rect width="{width}" height="{height}" rx="13"/></clipPath>
-  </defs>
-  <g clip-path="url(#outer)">
-    <rect width="100%" height="100%" fill="url(#background)"/>
-    <rect width="100%" height="100%" fill="url(#dots)" mask="url(#edge)"/>
-    <!-- Procedural ring sculpture, {label} composition -->
-    <g transform="{art_position}">
-{sculpture()}
-    </g>
-    <g fill="#b7d6db" font-family="Consolas, 'Liberation Mono', monospace" font-size="{handle_size}">
-      <text x="{left}" y="{handle_y}">@sujan28-rgb</text>
-    </g>
-    <text x="{left-3}" y="{name_y}" fill="#fcf6eb" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="{name_size}" letter-spacing="-3">Sujan D A</text>
-    <text x="{left}" y="{role_y}" fill="#e0e6e8" font-family="'Segoe UI', Arial, sans-serif" font-size="{role_size}">{role}</text>
-  </g>
-</svg>'''
+        w,h=270,173
+        inner = avatar(48,79,26) + label(88,77,"Sujan D A",27,weight=700) + label(88,101,"@sujan28-rgb",14,"#c5d5d9",mono=True)
+        inner += label(26,133,"Cybersecurity analyst",17,weight=600) + label(26,154,"AI & large language models",15,"#caddde")
+        return shell(20,48,w,h,"Profile",inner,body="#354752",shadow=True)
+    w,h=304,263
+    inner = avatar(w/2,88,39)
+    inner += label(w/2,158,"Sujan D A",35,weight=700,anchor="middle") + label(w/2,184,"@sujan28-rgb",16,"#cfdfdf",anchor="middle",mono=True)
+    inner += '<path d="M30 201H274" stroke="#a3b7bd" opacity=".30"/>'
+    inner += label(w/2,226,"Cybersecurity analyst",18,weight=650,anchor="middle") + label(w/2,248,"AI & large language models",15,"#cfdddf",anchor="middle")
+    return shell(55,61,w,h,"Profile",inner,body="#354752",shadow=True)
 
 
-save('sujan-cover.svg', cover(False))
-save('sujan-cover-mobile.svg', cover(True))
+def terminal_panel(compact):
+    x,y,w,h=(51,209,329,157) if compact else (333,151,515,174)
+    size=16 if compact else 20
+    pad=19 if compact else 24
+    first=55 if compact else 61
+    gap=21 if compact else 24
+    inner=''
+    for i,(value,color) in enumerate([("$ whoami","#a6e1d6"),("sujan28-rgb","#f2f5f4"),("$ ls projects/","#a6e1d6"),("sentinel-evidence/  lifequest/","#f4dec0")]):
+        inner += label(pad,first+i*gap,value,size,color,mono=True)
+    cy=first+4*gap
+    inner+=label(pad,cy,"$",size,"#a6e1d6",mono=True)
+    inner+='<style>@keyframes blink{50%{opacity:0}}.cursor{animation:blink 1.25s step-end 3}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>'
+    inner+=f'<rect class="cursor" x="{pad+size*1.35:.1f}" y="{cy-size*.73:.1f}" width="{size*.48:.1f}" height="{size*.8:.1f}" rx="1" fill="#c4d9da"/>'
+    return shell(x,y,w,h,"Terminal",inner,body="#202c35",shadow=True)
 
 
-def project_icon(title, start, end, artwork):
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144" role="img" aria-labelledby="title">
-  <title id="title">{title}</title>
-  <defs>
-    <linearGradient id="paper" x2=".9" y2="1"><stop stop-color="{start}"/><stop offset="1" stop-color="{end}"/></linearGradient>
-    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#fff" opacity=".13"/></pattern>
-    <clipPath id="square"><rect width="144" height="144" rx="18"/></clipPath>
-  </defs>
-  <g clip-path="url(#square)">
-    <rect width="144" height="144" fill="url(#paper)"/><rect width="144" height="144" fill="url(#grid)"/>
-    {artwork}
-  </g>
-</svg>'''
+for compact in (False,True):
+    w,h=(400,408) if compact else (900,439)
+    backdrop=wallpaper(w,h)
+    defs,scene=backdrop.split("</defs>",1)
+    art=defs+"</defs>"+f'<g clip-path="url(#screen)">{scene}{menubar(w,compact)}{profile_panel(compact)}{terminal_panel(compact)}</g>'
+    save("sujan-cover-mobile.svg" if compact else "sujan-cover.svg","Sujan’s desktop — Profile and Terminal",w,h,art)
 
 
-save('evidence.svg', project_icon('Sentinel Evidence', '#12363c', '#18252f', '''
-    <g stroke-linejoin="round" stroke-width="1.8">
-      <path d="m20 86 48-25 56 29-49 26z" fill="#1b4750" stroke="#67a8b0"/>
-      <path d="m20 75 48-25 56 29-49 26z" fill="#2a5761" stroke="#86c4cb"/>
-      <path d="m20 64 48-25 56 29-49 26z" fill="#24444c" stroke="#bce9e8"/>
-      <path d="m36 64 15-8 11 6 12-6 17 9 16-8" fill="none" stroke="#8ce4d5"/>
-      <g fill="#cef7dc" stroke="#24444c"><circle cx="36" cy="64" r="3.4"/><circle cx="62" cy="62" r="3.4"/><circle cx="91" cy="65" r="3.4"/></g>
-      <path d="M93 58V31m-6 6 6-6 6 6" fill="none" stroke="#f8c995"/>
-    </g>'''))
+def folder(accent):
+    return f'''<g transform="translate(22 56)" stroke-linejoin="round">
+      <path d="M1 8q0-4 4-4h13l5 5h20q4 0 4 4v20H1Z" fill="{accent}" opacity=".7"/>
+      <path d="M1 15h46l-2 20q0 3-4 3H6q-4 0-4-3z" fill="{accent}"/>
+      <path d="M4 17h39" stroke="#fff" opacity=".45"/>
+    </g>'''
 
-save('quest.svg', project_icon('LifeQuest', '#342840', '#26212e', '''
-    <g fill="none" stroke="#cda4ce" stroke-width="1.6" opacity=".75">
-      <path d="m16 98 32-13 20 8 31-16 26 9" stroke-dasharray="3 4"/><path d="M30 36v10m-5-5h10m82 53v10m-5-5h10"/>
-    </g>
-    <ellipse cx="75" cy="114" rx="28" ry="5" fill="#191823" opacity=".75"/>
-    <g stroke="#ffe0b4" stroke-width="1.4" stroke-linejoin="round">
-      <path d="m73 24 23 28 4 20-28 33-27-34 5-22z" fill="#b885bc"/>
-      <path d="m73 24-9 37-19 10 5-22z" fill="#f5bbab"/>
-      <path d="m73 24 23 28-18 8z" fill="#ffe1b5"/>
-      <path d="m64 61 9-37 5 36-6 45z" fill="#f6c0c6"/>
-      <path d="m78 60 18-8 4 20-28 33z" fill="#b889c7"/>
-      <path d="m64 61-19 10 27 34z" fill="#aa7eb0"/>
-    </g>
-    <path d="m110 32 2.8 6.7 6.2 2.8-6.2 2.6-2.8 6.7-2.7-6.7-6.2-2.6 6.2-2.8z" fill="#ffe2b7"/>'''))
+
+for name,title,caption,sub,stack,accent in [
+    ("evidence.svg","Sentinel Evidence","Console","Trace findings to Windows events.","Python · FastAPI · SQLite","#8ed2d5"),
+    ("quest.svg","LifeQuest","Quest log","Turn a completed habit into XP.","React · TypeScript · Node.js","#ecc995"),
+]:
+    inner=folder(accent)+label(82,78,title,23,weight=700)
+    inner+=label(22,119,sub,16,"#e0eaec")+label(22,144,stack,14,"#bed0d6",mono=True)
+    save(name,title,330,160,shell(0,0,330,160,caption,inner,body="#293b46"))
+
+
+toolkit=[
+    ("Security","Windows events · Normalization · Evidence tracing"),
+    ("Languages","Python · TypeScript · JavaScript · SQL"),
+    ("Web","React · HTML · CSS · Tailwind CSS · Node.js · FastAPI"),
+    ("Storage","SQLite · PostgreSQL · MongoDB"),
+]
+for compact in (False,True):
+    w,h=(400,331) if compact else (880,202)
+    inner=''
+    for i,(key,value) in enumerate(toolkit):
+        y=(53+i*68) if compact else (64+i*36)
+        inner+=label(20 if compact else 30,y,key,15 if compact else 17,"#a9d7d6",600,mono=True)
+        if compact:
+            lines={"Security":["Windows events · Normalization","Evidence tracing"],"Web":["React · HTML · CSS · Tailwind CSS","Node.js · FastAPI"]}.get(key,[value])
+            inner+="".join(label(20,y+21+19*j,line,16,"#eff5f5") for j,line in enumerate(lines))
+        else:
+            inner+=label(178,y,value,20,"#eff5f5")
+    save("toolkit-mobile.svg" if compact else "toolkit.svg","System Information — Sujan’s toolkit",w,h,shell(0,0,w,h,"System Information",inner,body="#2b3b47"))
+
+
+dock_apps=[
+    ("projects","Projects","#64bef1","#317bcc",'<path d="M14 23h9l4 4h12v12H14z" fill="#fff"/><path d="M14 29h25" stroke="#5098cf"/>'),
+    ("portfolio","Portfolio","#b0a0df","#7560a8",'<rect x="14" y="23" width="26" height="17" rx="3" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M22 23v-3h10v3m-17 7q12 6 24 0" fill="none" stroke="#fff" stroke-width="2"/>'),
+    ("linkedin","LinkedIn","#4997cf","#0a66a5",'<text x="27" y="39" fill="white" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700">in</text>'),
+    ("mail","Email","#78b9ff","#2f6bce",'<rect x="13" y="22" width="28" height="18" rx="3" fill="#f4fbff"/><path d="m14 24 13 10 13-10" stroke="#5794dd" stroke-width="2" fill="none"/>'),
+]
+for key,title,top,bottom,icon in dock_apps:
+    bg=f'<defs><linearGradient id="a" x2=".16" y2="1"><stop stop-color="{top}"/><stop offset="1" stop-color="{bottom}"/></linearGradient></defs>'
+    panel=f'<rect x=".5" y=".5" width="61" height="73" rx="11" fill="#e4eaed" stroke="#a3b5be"/><g transform="translate(4 -2)"><rect x="8" y="11" width="38" height="38" rx="10" fill="url(#a)"/>{icon}</g>'
+    save("dock-"+key+".svg",title,62,74,bg+panel+label(31,63,title,11.5,"#263641",650,"middle"))
