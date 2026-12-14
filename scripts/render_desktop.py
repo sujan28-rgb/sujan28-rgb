@@ -60,12 +60,12 @@ def hero(compact):
     background += label(26, 36, "@sujan28-rgb", 13, "#a6a5bb", mono=True)
     name_size = 51 if compact else 103
     name_y = 112 if compact else 148
-    background += f'<text x="{w/2}" y="{name_y}" text-anchor="middle" font-size="{name_size}" font-weight="800" letter-spacing="-3" fill="url(#name)" stroke="#a7a4d4" stroke-opacity=".3" stroke-width=".7">sujan dharma</text>'
+    background += f'<text x="{w/2}" y="{name_y}" text-anchor="middle" font-size="{name_size}" font-weight="800" letter-spacing="-3" fill="url(#name)" stroke="#a7a4d4" stroke-opacity=".3" stroke-width=".7">SUJAN D A</text>'
     x, y, tw, th = (20, 150, 400, 405) if compact else (66, 184, 768, 282)
     font = 14 if compact else 17
     lines = [
         ("$ whoami", "#42e9ee"),
-        ("Sujan Dharma · B.Tech student", "#f1effa"),
+        ("SUJAN D A · B.Tech student", "#f1effa"),
         ("Amrita Vishwa Vidyapeetham", "#f1effa"),
         ("", "#f1effa"),
         ("$ cat interests.txt", "#42e9ee"),
@@ -112,7 +112,7 @@ def hero(compact):
 for compact in (False, True):
     w,h,art = hero(compact)
     save("whoami-desktop-mobile.svg" if compact else "whoami-desktop.svg",
-         "Sujan Dharma — cybersecurity, AI and a terminal introduction", w,h,art)
+         "SUJAN D A — cybersecurity, AI and a terminal introduction", w,h,art)
 
 
 def folder(accent):
