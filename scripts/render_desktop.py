@@ -165,15 +165,23 @@ def profile_panel(compact):
 
 
 def terminal_panel(compact):
-    x,y,w,h=(51,209,329,157) if compact else (333,151,515,174)
-    size=16 if compact else 20
-    pad=19 if compact else 24
-    first=55 if compact else 61
-    gap=21 if compact else 24
-    inner=''
-    for i,(value,color) in enumerate([("$ whoami","#a6e1d6"),("sujan28-rgb","#f2f5f4"),("$ ls projects/","#a6e1d6"),("sentinel-evidence/  lifequest/","#f4dec0")]):
-        inner += label(pad,first+i*gap,value,size,color,mono=True)
-    cy=first+4*gap
+    x, y, w = (51, 209, 329) if compact else (333, 133, 515)
+    size = 15 if compact else 18
+    pad = 17 if compact else 24
+    first = 52 if compact else 58
+    gap = 20 if compact else 23
+    lines = [
+        ("$ whoami", "#a6e1d6"),
+        ("Sujan Dharma · B.Tech student", "#f2f5f4"),
+        ("Amrita Vishwa Vidyapeetham", "#f2f5f4"),
+        ("AI Wing Trainee · Intel IoT Club", "#f2f5f4"),
+        ("$ ls projects/", "#a6e1d6"),
+        ("sentinel-evidence/  lifequest/", "#f4dec0"),
+    ]
+    inner = "".join(label(pad, first + i*gap, value, size, color, mono=True)
+                    for i, (value, color) in enumerate(lines))
+    cy = first + len(lines)*gap
+    h = cy + (14 if compact else 17)
     inner+=label(pad,cy,"$",size,"#a6e1d6",mono=True)
     inner+='<style>@keyframes blink{50%{opacity:0}}.cursor{animation:blink 1.25s step-end 3}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>'
     inner+=f'<rect class="cursor" x="{pad+size*1.35:.1f}" y="{cy-size*.73:.1f}" width="{size*.48:.1f}" height="{size*.8:.1f}" rx="1" fill="#c4d9da"/>'
@@ -185,7 +193,7 @@ for compact in (False,True):
     backdrop=wallpaper(w,h)
     defs,scene=backdrop.split("</defs>",1)
     art=defs+"</defs>"+f'<g clip-path="url(#screen)">{scene}{menubar(w,compact)}{profile_panel(compact)}{terminal_panel(compact)}</g>'
-    save("sujan-aurora-mobile.svg" if compact else "sujan-aurora.svg","Sujan’s desktop — Profile and Terminal",w,h,art)
+    save("whoami-desktop-mobile.svg" if compact else "whoami-desktop.svg","Sujan’s desktop — Profile and Terminal",w,h,art)
 
 
 def folder(accent):
