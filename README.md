@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/desktop/whoami-desktop-mobile.svg">
-  <img src="./assets/desktop/whoami-desktop.svg" width="100%" alt="Sujan Dharma’s terminal profile in a dark glass theme with cyan and purple glow. B.Tech student at Amrita Vishwa Vidyapeetham, AI Wing Trainee at the Intel IoT Club, interested in cybersecurity, AI and large language models. Projects include Sentinel Evidence and LifeQuest.">
+  <img src="./assets/desktop/whoami-desktop.svg" width="100%" alt="SUJAN D A’s terminal profile in a dark glass theme with cyan and purple glow. B.Tech student at Amrita Vishwa Vidyapeetham, AI Wing Trainee at the Intel IoT Club, interested in cybersecurity, AI and large language models. Projects include Sentinel Evidence and LifeQuest.">
 </picture>
 
 <p align="center"><a href="#selected-projects"><img src="./assets/desktop/dock-projects.svg" width="58" alt="Selected projects"></a> <a href="https://github.com/sujan28-rgb/portfolio"><img src="./assets/desktop/dock-portfolio.svg" width="58" alt="Portfolio source"></a> <a href="https://www.linkedin.com/in/sujan-dharma-a8730336b/"><img src="./assets/desktop/dock-linkedin.svg" width="58" alt="LinkedIn profile"></a> <a href="mailto:dharmasujan19@gmail.com"><img src="./assets/desktop/dock-mail.svg" width="58" alt="Email Sujan"></a></p>
@@ -8,7 +8,7 @@
 <details>
 <summary><strong>More about me</strong></summary>
 
-I’m Sujan Dharma. I’m studying for a B.Tech at Amrita Vishwa Vidyapeetham and joined the Intel IoT Club in October 2026 as an AI Wing Trainee.
+I’m SUJAN D A. I’m studying for a B.Tech at Amrita Vishwa Vidyapeetham and joined the Intel IoT Club in October 2026 as an AI Wing Trainee.
 
 I’m interested in how local AI can help people investigate security events. On Sentinel, I worked on turning Windows events into records an investigator can trace. Our team was one of 32 to qualify for Round 2 of Hacktoberfest Hack Day Coimbatore 2026.
 
