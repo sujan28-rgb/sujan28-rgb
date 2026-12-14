@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144" role="img" aria-labelledby="title">
+  <title id="title">Sentinel Evidence</title>
+  <defs>
+    <linearGradient id="paper" x2=".9" y2="1"><stop stop-color="#12363c"/><stop offset="1" stop-color="#18252f"/></linearGradient>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#fff" opacity=".13"/></pattern>
+    <clipPath id="square"><rect width="144" height="144" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#square)">
+    <rect width="144" height="144" fill="url(#paper)"/><rect width="144" height="144" fill="url(#grid)"/>
+    
+    <g stroke-linejoin="round" stroke-width="1.8">
+      <path d="m20 86 48-25 56 29-49 26z" fill="#1b4750" stroke="#67a8b0"/>
+      <path d="m20 75 48-25 56 29-49 26z" fill="#2a5761" stroke="#86c4cb"/>
+      <path d="m20 64 48-25 56 29-49 26z" fill="#24444c" stroke="#bce9e8"/>
+      <path d="m36 64 15-8 11 6 12-6 17 9 16-8" fill="none" stroke="#8ce4d5"/>
+      <g fill="#cef7dc" stroke="#24444c"><circle cx="36" cy="64" r="3.4"/><circle cx="62" cy="62" r="3.4"/><circle cx="91" cy="65" r="3.4"/></g>
+      <path d="M93 58V31m-6 6 6-6 6 6" fill="none" stroke="#f8c995"/>
+    </g>
+  </g>
+</svg>

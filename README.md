@@ -1,82 +1,75 @@
-<p align="center">
-  <img src="sujan-desktop.svg" width="100%" alt="Sujan D A, cybersecurity analyst interested in AI and LLMs. Featured projects include Sentinel Evidence and LifeQuest.">
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/identity/sujan-cover-mobile.svg">
+  <img src="./assets/identity/sujan-cover.svg" width="100%" alt="Sujan D A — cybersecurity, AI and large language models">
+</picture>
 
-<p align="center">
-  <a href="https://github.com/sujan28-rgb/portfolio">Portfolio source</a> ·
-  <a href="https://www.linkedin.com/in/sujan-dharma-a8730336b/">LinkedIn</a> ·
-  <a href="mailto:dharmasujan19@gmail.com">Email</a> ·
-  <a href="https://github.com/sujan28-rgb?tab=repositories">All repositories</a>
-</p>
+I’m a cybersecurity analyst in Coimbatore. I work with Windows event data and build web applications in Python and TypeScript.
 
-## `whoami`
+[Selected projects](#selected-projects) · [Toolkit](#toolkit) · [LinkedIn](https://www.linkedin.com/in/sujan-dharma-a8730336b/) · [Email me](mailto:dharmasujan19@gmail.com)
 
-I'm Sujan. I’m interested in cybersecurity and large language models. Two projects show how I work. In Sentinel Evidence, I trace findings back to the Windows events behind them. In LifeQuest, I turn a completed habit into a reward you can see on the quest board.
+## Selected projects
 
-## Featured projects
+<a href="https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club"><img align="right" src="./assets/identity/evidence.svg" width="84" height="84" alt="Open the Sentinel Evidence repository"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club"><img src="assets/cards/sentinel-indigo-bright.svg" alt="Sentinel Evidence" width="100%"></a>
-  <h3><a href="https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club">Sentinel Evidence</a></h3>
-  <p>On this team project, I built the intake path that turns raw Windows events into consistent SQLite records. An investigator can follow a finding back to the event that supports it.</p>
-  <p><sub>Python · FastAPI · SQLite</sub></p>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/sujan28-rgb/Web-development"><img src="assets/cards/lifequest-indigo-bright.svg" alt="LifeQuest" width="100%"></a>
-  <h3><a href="https://github.com/sujan28-rgb/Web-development">LifeQuest</a></h3>
-  <p>I built a habit tracker where finishing a task earns XP and gold. Task difficulty and streaks feed the reward calculation, so a harder habit can push your character into the next level.</p>
-  <p><sub>React · TypeScript · Node.js</sub></p>
-</td>
-</tr>
-</table>
+### Sentinel Evidence
 
-[Read the LifeQuest reward logic](https://github.com/sujan28-rgb/Web-development/blob/main/server/rpgEngine.ts) · [Read the Sentinel Evidence design brief](https://github.com/sujan28-rgb/Root-access)
+Trace an investigation finding back to the Windows event that supports it. On this team project, I built the intake and normalization code that stores those events in SQLite.
+
+**Python · FastAPI · SQLite**
+
+[Explore Sentinel Evidence](https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club) · [Read the architecture](https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club/blob/main/docs/architecture-spec.md)
+
+---
+
+<a href="https://github.com/sujan28-rgb/Web-development"><img align="right" src="./assets/identity/quest.svg" width="84" height="84" alt="Open the LifeQuest repository"></a>
+
+### LifeQuest
+
+Finish a habit, earn gold, and level up a character. I built the reward system so both task difficulty and the length of a streak affect what a player earns.
+
+**React · TypeScript · Node.js**
+
+[Explore LifeQuest](https://github.com/sujan28-rgb/Web-development) · [Read the reward calculation](https://github.com/sujan28-rgb/Web-development/blob/main/server/rpgEngine.ts)
 
 ## Toolkit
 
-| Area | What I work with |
-| --- | --- |
-| Security analysis | Windows event logs, event normalization, evidence tracing |
-| Languages | Python, TypeScript, JavaScript, SQL |
-| Web interfaces | React, HTML, CSS, Tailwind CSS |
-| Backend and data | Node.js, FastAPI, SQLite, PostgreSQL, MongoDB |
+- **Security analysis** — Windows event logs, event normalization, and evidence tracing.
+- **Languages** — Python, TypeScript, JavaScript, and SQL.
+- **Web development** — React, HTML, CSS, Tailwind CSS, Node.js, and FastAPI.
+- **Data storage** — SQLite, PostgreSQL, and MongoDB.
 
 <details>
 <summary><strong>More projects and practice</strong></summary>
 
-| Repository | What’s inside |
-| --- | --- |
-| [Personal portfolio](https://github.com/sujan28-rgb/portfolio) | A single-page site with light and dark themes built with HTML, CSS, and JavaScript. |
-| [Artisan Workspace](https://github.com/sujan28-rgb/ArtisanWorkspace) | A fork with a Python prototype that turns a spoken product description into a marketplace listing. |
-| [LeetCode practice](https://github.com/sujan28-rgb/LeetCode-Solution) | My workspace for algorithm practice. |
-| [README template](https://github.com/sujan28-rgb/README-Template) | A fork with a blank starter and a worked example for documenting projects. |
-| [First commit](https://github.com/sujan28-rgb/New-init-repo) | The HTML paragraph I started with. |
-| [Profile gallery](https://github.com/sujan28-rgb/sujan28-rgb) | The Markdown and SVG artwork behind this page. |
+- [Personal portfolio](https://github.com/sujan28-rgb/portfolio) — A single-page site with light and dark themes, built with HTML, CSS, and JavaScript.
+- [Artisan Workspace](https://github.com/sujan28-rgb/ArtisanWorkspace) — A fork with a Python prototype for turning a spoken product description into a marketplace listing.
+- [Sentinel Evidence design brief](https://github.com/sujan28-rgb/Root-access) — The evidence model behind the team implementation.
+- [LeetCode practice](https://github.com/sujan28-rgb/LeetCode-Solution) — My workspace for algorithm practice.
+- [README template](https://github.com/sujan28-rgb/README-Template) — A fork with a starter and a worked documentation example.
+- [Profile source](https://github.com/sujan28-rgb/sujan28-rgb) — The Markdown and SVG artwork behind this page.
 
 </details>
 
 <details>
 <summary><strong>Courses and hackathons</strong></summary>
 
-| Course | Issuer | Completed |
-| --- | --- | --- |
-| [Play It Safe: Manage Security Risks](https://coursera.org/verify/ZZ3J3LNTMRTL) | Google via Coursera | Sep 2026 |
-| [Foundations of Cybersecurity](https://coursera.org/verify/HZPVUGS9NK5Z) | Google via Coursera | Aug 2026 |
-| GitHub Basics | Simplilearn SkillUp | Sep 2026 |
-| MATLAB Onramp | MathWorks Training Services | Jul 2026 |
-| Introduction to HTML | Simplilearn SkillUp | Jul 2025 |
-
+- [Play It Safe: Manage Security Risks](https://coursera.org/verify/ZZ3J3LNTMRTL) — Google via Coursera, September 2026.
+- [Foundations of Cybersecurity](https://coursera.org/verify/HZPVUGS9NK5Z) — Google via Coursera, August 2026.
+- **GitHub Basics** — Simplilearn SkillUp, September 2026.
+- **MATLAB Onramp** — MathWorks Training Services, July 2026.
+- **Introduction to HTML** — Simplilearn SkillUp, July 2025.
 - **Hacktoberfest Hack Day Coimbatore** — I attended the INIT Club and iDEA Club event on 8 October 2026.
 - **Adobe University Hackathon** — I received a certificate of participation on 9 August 2026.
 
 </details>
 
-## GitHub activity
+<details>
+<summary><strong>GitHub activity and languages</strong></summary>
 
-<p><img src="assets/activity/weekly-indigo-bright.svg" width="100%" alt="Weekly GitHub contributions and repository activity"></p>
+<p><img src="./assets/activity/weekly-indigo-bright.svg" width="100%" alt="Weekly GitHub contributions and repository activity"></p>
 <p>
-  <img src="assets/activity/streak-indigo-bright.svg" width="49%" alt="Current and best contribution streak">
-  <img src="assets/activity/languages-indigo-bright.svg" width="49%" alt="Top languages in my public non-fork repositories">
+  <img src="./assets/activity/streak-indigo-bright.svg" width="360" alt="Current and best contribution streak">
+  <img src="./assets/activity/languages-indigo-bright.svg" width="360" alt="Top languages in my public non-fork repositories">
 </p>
+
+</details>
