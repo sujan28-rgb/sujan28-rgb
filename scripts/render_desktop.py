@@ -51,6 +51,29 @@ def definitions():
     </defs>"""
 
 
+def type_terminal(rows, font):
+    """Reveal characters in reading order, then blink at the final prompt."""
+    inner = []
+    elapsed = 300
+    for x, y, value, color in rows:
+        if not value:
+            elapsed += 180
+            continue
+        characters = []
+        for character in value:
+            characters.append(
+                f'<tspan class="terminal-character" style="animation-delay:{elapsed}ms">'
+                f'{escape(character)}</tspan>'
+            )
+            elapsed += 22
+        inner.append(
+            f'<text x="{x}" y="{y}" font-size="{font}" font-family="{MONO}" '
+            f'fill="{color}" xml:space="preserve">{"".join(characters)}</text>'
+        )
+        elapsed += 105
+    return "".join(inner), elapsed
+
+
 def hero(compact):
     w, h = (440, 710) if compact else (900, 610)
     background = f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="18" fill="#080910" stroke="#25263c"/>'
@@ -79,17 +102,29 @@ def hero(compact):
     ]
     if compact:
         lines[5:6] = [("Cybersecurity · AI", "#b9b3d3"), ("Large language models", "#b9b3d3")]
-        inner = "".join(label(22, 61+i*23, value, font, color, mono=True) for i,(value,color) in enumerate(lines))
+        rows = [(22, 61+i*23, value, color) for i, (value, color) in enumerate(lines)]
         cursor_y = 61 + len(lines)*23
     else:
         lines[5] = ("Cybersecurity · AI · LLMs", "#b9b3d3")
-        # Two command groups keep the desktop terminal wide and readable.
-        inner = "".join(label(26, 67+i*27, value, font, color, mono=True) for i,(value,color) in enumerate(lines[:6]))
-        inner += "".join(label(420, 67+i*27, value, font, color, mono=True) for i,(value,color) in enumerate(lines[7:]))
+        # Type the left column before moving to the right column.
+        rows = [(26, 67+i*27, value, color) for i, (value, color) in enumerate(lines[:6])]
+        rows.extend((420, 67+i*27, value, color) for i, (value, color) in enumerate(lines[7:]))
         cursor_y = 244
-    inner += label(22 if compact else 420, cursor_y, "$", font, "#42e9ee", mono=True)
-    inner += f'<rect x="{42 if compact else 444}" y="{cursor_y-13}" width="8" height="16" fill="#42e9ee" class="cursor"/>'
-    inner += '<style>@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:no-preference){.cursor{animation:blink 1.2s step-end 5}}</style>'
+    prompt_x = 22 if compact else 420
+    rows.append((prompt_x, cursor_y, "$", "#42e9ee"))
+    inner, elapsed = type_terminal(rows, font)
+    inner += f'<rect class="cursor" x="{prompt_x+font*1.4:.1f}" y="{cursor_y-13}" width="8" height="16" fill="#42e9ee" style="animation-delay:{elapsed}ms,{elapsed+1}ms"/>'
+    inner += """<style>
+      @keyframes type-in {from {opacity:0} to {opacity:1}}
+      @keyframes blink {50% {opacity:0}}
+      @media (prefers-reduced-motion:no-preference) {
+        .terminal-character {animation:type-in 1ms step-end both}
+        .cursor {animation:type-in 1ms step-end backwards, blink 1.2s step-end 5}
+      }
+      @media (prefers-reduced-motion:reduce) {
+        .terminal-character,.cursor {animation:none}
+      }
+    </style>"""
     background += f'<path d="M{x} {y}H{x+tw}" stroke="url(#edge)" stroke-width="3"/>'
     background += shell(x,y,tw,th,"sujan@github ~ terminal",inner,bar=36,body="url(#glass)")
     background += f'<path d="M{x+20} {y+th}H{x+tw-20}" stroke="url(#edge)" stroke-width="2"/>'
