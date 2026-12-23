@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 364" role="img" aria-labelledby="title desc">
 <title id="title">GitHub activity · SUJAN D A</title>
-<desc id="desc">21 Dec 2025 – 22 Dec 2026. 100 contributions across 16 active days. Bars show weekly totals.</desc>
+<desc id="desc">21 Dec 2025 – 23 Dec 2026. 97 contributions across 16 active days. Bars show weekly totals.</desc>
 <style>
 @keyframes rise { from { transform:scaleY(.08) } to { transform:scaleY(1) } }
 @media (prefers-reduced-motion:no-preference) { .tower { animation:rise 0.85s ease-out backwards } }
@@ -8,9 +8,9 @@
 <defs><linearGradient id="bg"><stop stop-color="#101126"/><stop offset="1" stop-color="#101126"/></linearGradient></defs>
 <rect x="1" y="1" width="958" height="362" rx="14" fill="url(#bg)" stroke="#363952"/>
 <g font-family="Segoe UI,Arial,sans-serif"><text x="32" y="39" fill="#ff9e88" font-size="21">Weekly contributions</text>
-<text x="928" y="39" text-anchor="end" fill="#c1c3d9" font-size="15">21 Dec 2025 – 22 Dec 2026</text>
+<text x="928" y="39" text-anchor="end" fill="#c1c3d9" font-size="15">21 Dec 2025 – 23 Dec 2026</text>
 <text x="32" y="98" fill="#f5f4ff" font-size="39" font-weight="700">7</text><text x="32" y="124" fill="#c1c3d9" font-size="17">Public repositories</text>
-<text x="262" y="98" fill="#f5f4ff" font-size="39" font-weight="700">100</text><text x="262" y="124" fill="#c1c3d9" font-size="17">Contributions</text>
+<text x="262" y="98" fill="#f5f4ff" font-size="39" font-weight="700">97</text><text x="262" y="124" fill="#c1c3d9" font-size="17">Contributions</text>
 <text x="492" y="98" fill="#f5f4ff" font-size="39" font-weight="700">16</text><text x="492" y="124" fill="#c1c3d9" font-size="17">Active days</text>
 <text x="722" y="98" fill="#f5f4ff" font-size="39" font-weight="700">38</text><text x="722" y="124" fill="#c1c3d9" font-size="17">Best day</text>
 <path d="M32 148H928" stroke="#363952"/>
@@ -53,7 +53,7 @@
 <rect class="tower" x="640.60" y="290.00" width="13.91" height="0.00" fill="#bec6ff" style="transform-origin:640.60px 290px;animation-delay:360ms"><title>2026-08-30: 0 contributions this week</title></rect>
 <rect class="tower" x="657.51" y="274.62" width="13.91" height="15.38" fill="#bec6ff" style="transform-origin:657.51px 290px;animation-delay:370ms"><title>2026-09-06: 5 contributions this week</title></rect>
 <rect class="tower" x="674.42" y="286.92" width="13.91" height="3.08" fill="#bec6ff" style="transform-origin:674.42px 290px;animation-delay:380ms"><title>2026-09-13: 1 contributions this week</title></rect>
-<rect class="tower" x="691.32" y="271.54" width="13.91" height="18.46" fill="#bec6ff" style="transform-origin:691.32px 290px;animation-delay:390ms"><title>2026-09-20: 6 contributions this week</title></rect>
+<rect class="tower" x="691.32" y="280.77" width="13.91" height="9.23" fill="#bec6ff" style="transform-origin:691.32px 290px;animation-delay:390ms"><title>2026-09-20: 3 contributions this week</title></rect>
 <rect class="tower" x="708.23" y="283.85" width="13.91" height="6.15" fill="#bec6ff" style="transform-origin:708.23px 290px;animation-delay:400ms"><title>2026-09-27: 2 contributions this week</title></rect>
 <rect class="tower" x="725.13" y="271.54" width="13.91" height="18.46" fill="#bec6ff" style="transform-origin:725.13px 290px;animation-delay:410ms"><title>2026-10-04: 6 contributions this week</title></rect>
 <rect class="tower" x="742.04" y="265.38" width="13.91" height="24.62" fill="#bec6ff" style="transform-origin:742.04px 290px;animation-delay:420ms"><title>2026-10-11: 8 contributions this week</title></rect>
